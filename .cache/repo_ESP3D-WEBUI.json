@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795844906.0285823,
+  "timestamp": 1795928228.7617188,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -22,12 +22,26 @@
         "protected": false,
         "issues": [
           {
+            "number": 468,
+            "title": "Add Marlin capability-gated binary file upload",
+            "body": "## Summary\r\n\r\nAdds capability-gated Marlin binary uploads for G-code and printer firmware `.bin` files.\r\n\r\nLCD SD and USB file browsing is already implemented in PR 467 and is reused by this PR.\r\n\r\n- Uses Marlin `BINARY_FILE_TRANSFER` (`M28 B1`) instead of legacy text upload fallback.\r\n- Supports onboard SD, LCD SD, and USB with `M21 S`, `M21 L`, and `M21 U` before transfer.\r\n- Uses Fletcher packet checksums, acknowledgements, resend handling, timeout cleanup, and transfer cancellation.\r\n- Keeps ESP Flash `/files` and ESP OTA `/updatefw` unchanged.\r\n- Prevents printer `.bin` files from being routed to ESP Flash.\r\n\r\n## Relationship to PR 467\r\n\r\nPR 467 supplies LCD SD/USB browsing, mount preferences, and file listing. This PR contains only the binary upload implementation.\r\n\r\n## Validation\r\n\r\n- Marlin WebUI production build passes.\r\n- Round-trip tests pass.\r\n- `git diff --check` passes.\r\n\r\n## Physical validation required\r\n\r\n- G-code upload to onboard SD, LCD SD, and USB.\r\n- Printer `.bin` upload to onboard SD, LCD SD, and USB.\r\n- Cancel and timeout cleanup.\r\n- ESP OTA update remains unchanged.\r\n",
+            "state": "open",
+            "created_at": "2026-11-29T01:16:18+00:00",
+            "updated_at": "2026-11-29T02:49:03+00:00",
+            "closed_at": null,
+            "url": "https://github.com/luc-github/ESP3D-WEBUI/pull/468",
+            "is_pr": true,
+            "labels": [],
+            "priority": "normal",
+            "assignee": null
+          },
+          {
             "number": 467,
             "title": "Add Marlin LCD SD and USB file browsing",
             "body": "Adds LCD SD and USB file-system sources to the Marlin target.\r\n\r\n- LCD SD lists with M21 L;M20\r\n- USB lists with M21 U;M20\r\n- Play/delete commands mount the selected storage before operating\r\n- Adds display options, sorting preferences, default filesystem options, and stream response handling\r\n\r\nValidation: staged JSON parsing and git diff --check passed. Node/npm was unavailable in this environment, so the webpack build could not be run.",
             "state": "open",
             "created_at": "2026-11-27T23:10:37+00:00",
-            "updated_at": "2026-11-28T00:29:36+00:00",
+            "updated_at": "2026-11-29T00:20:24+00:00",
             "closed_at": null,
             "url": "https://github.com/luc-github/ESP3D-WEBUI/pull/467",
             "is_pr": true,
@@ -644,19 +658,6 @@
         }
       ],
       "commit_activity": [
-        {
-          "week": "2025-11-30T00:00:00+00:00",
-          "total": 3,
-          "days": [
-            0,
-            0,
-            3,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
         {
           "week": "2025-12-07T00:00:00+00:00",
           "total": 0,
@@ -1319,6 +1320,19 @@
             0,
             0
           ]
+        },
+        {
+          "week": "2026-11-29T00:00:00+00:00",
+          "total": 0,
+          "days": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
         }
       ]
     },
@@ -1326,7 +1340,7 @@
       "size": 147525,
       "stars": 903,
       "forks": 359,
-      "open_issues": 12,
+      "open_issues": 13,
       "watchers": 903,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
