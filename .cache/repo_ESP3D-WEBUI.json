@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795928228.7617188,
+  "timestamp": 1796016924.5038686,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -7,7 +7,7 @@
     "url": "https://github.com/luc-github/ESP3D-WEBUI",
     "language": "JavaScript",
     "created_at": "2017-05-19T07:02:14+00:00",
-    "updated_at": "2026-11-27T14:38:21+00:00",
+    "updated_at": "2026-11-29T18:37:12+00:00",
     "branches": [
       {
         "name": "3.0",
@@ -23,11 +23,11 @@
         "issues": [
           {
             "number": 468,
-            "title": "Add Marlin capability-gated binary file upload",
-            "body": "## Summary\r\n\r\nAdds capability-gated Marlin binary uploads for G-code and printer firmware `.bin` files.\r\n\r\nLCD SD and USB file browsing is already implemented in PR 467 and is reused by this PR.\r\n\r\n- Uses Marlin `BINARY_FILE_TRANSFER` (`M28 B1`) instead of legacy text upload fallback.\r\n- Supports onboard SD, LCD SD, and USB with `M21 S`, `M21 L`, and `M21 U` before transfer.\r\n- Uses Fletcher packet checksums, acknowledgements, resend handling, timeout cleanup, and transfer cancellation.\r\n- Keeps ESP Flash `/files` and ESP OTA `/updatefw` unchanged.\r\n- Prevents printer `.bin` files from being routed to ESP Flash.\r\n\r\n## Relationship to PR 467\r\n\r\nPR 467 supplies LCD SD/USB browsing, mount preferences, and file listing. This PR contains only the binary upload implementation.\r\n\r\n## Validation\r\n\r\n- Marlin WebUI production build passes.\r\n- Round-trip tests pass.\r\n- `git diff --check` passes.\r\n\r\n## Physical validation required\r\n\r\n- G-code upload to onboard SD, LCD SD, and USB.\r\n- Printer `.bin` upload to onboard SD, LCD SD, and USB.\r\n- Cancel and timeout cleanup.\r\n- ESP OTA update remains unchanged.\r\n",
+            "title": "Fix Marlin binary file transfer lifecycle",
+            "body": "## Summary\n\nRestores the proven pre-Heatshrink Marlin binary file transfer implementation.\n\n- Uses verified P0/P1/P2 mount commands.\n- Uses Marlin SYNC/QUERY/OPEN/WRITE/CLOSE sequencing.\n- Uses eight-packet pipelined WRITE windows.\n- Keeps transfer and cancellation cleanup tied to the exact sanitized destination filename.\n- Preserves LCD SD and USB list/play/delete behavior.\n\n## Testing\n\n- M115 and P0/P1/P2 syntax verified against Marlin source/hardware.\n- M28 B1, SYNC, QUERY, OPEN, WRITE acknowledgement, CLOSE, and M30 sequences observed on hardware.\n- Production Marlin WebUI bundle rebuilt successfully.\n- Round-trip tests passed.\n\n## Current status\n\nHeatshrink is disabled. The branch is rolled back to the proven uncompressed baseline and rebuilt.\n\n## Known limitations\n\n- ESP3D firmware relay isolation remains separate.\n- Final file persistence must be confirmed with M20 on the selected volume.",
             "state": "open",
             "created_at": "2026-11-29T01:16:18+00:00",
-            "updated_at": "2026-11-29T02:49:03+00:00",
+            "updated_at": "2026-11-30T02:40:36+00:00",
             "closed_at": null,
             "url": "https://github.com/luc-github/ESP3D-WEBUI/pull/468",
             "is_pr": true,
@@ -261,7 +261,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 365,
+        "contributions": 370,
         "url": "https://github.com/luc-github"
       },
       {
@@ -332,6 +332,36 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "603a466",
+          "message": "missing files for embedded",
+          "author": "Luc",
+          "date": "2026-11-30T04:09:40+00:00"
+        },
+        {
+          "sha": "52c3667",
+          "message": "Update README badges for version 3.X\n\nUpdated badge URLs in README to reflect version 3.X.",
+          "author": "Luc",
+          "date": "2026-11-30T03:24:50+00:00"
+        },
+        {
+          "sha": "1d7d1be",
+          "message": "Make Stop commande contextual in CNC Jog panel : cancel Jog if jog / reset is homing\n\nMake toaster smarter by extend time out if new toast is same as current to avoid to overflow the screen when auto reporting and alarm is on",
+          "author": "Luc",
+          "date": "2026-11-29T14:33:03+00:00"
+        },
+        {
+          "sha": "44333a4",
+          "message": "Optimize embedded source code to decrease embedded footprint\n\nAdd script to follow embedded size",
+          "author": "Luc",
+          "date": "2026-11-27T12:04:28+00:00"
+        },
+        {
+          "sha": "1b9dbad",
+          "message": "Add interactive menu in dev server\n\nFix embedded  if no flash filesystem",
+          "author": "Luc",
+          "date": "2026-11-27T11:17:27+00:00"
+        },
         {
           "sha": "d6b0a5e",
           "message": "New UI Fixed Mode allowing positioning panel anywhere with any size to simulate one panel screen (#466)\n\nNew CNC Change Tool Panel\nUpdate CNC Probe Panel\nAdd Inch support in CNC UI\nAdd G5.X selection feature in CNC panel\nFix bug with https when not explicit port is provided\nAdd https /wss mock server for tests\nSeveral small bug fixes\nMassive refactoring to decrease core code and keep final footprint under 100KB",
@@ -625,36 +655,6 @@
           "message": "Add more supported languages\n\nAdd new scripts to build language packs",
           "author": "Luc",
           "date": "2024-12-21T03:02:34+00:00"
-        },
-        {
-          "sha": "c145b01",
-          "message": "Update README.md",
-          "author": "Luc",
-          "date": "2024-12-18T04:20:05+00:00"
-        },
-        {
-          "sha": "242f7b0",
-          "message": "Fix version in readme and json orz",
-          "author": "Luc",
-          "date": "2024-12-18T04:07:58+00:00"
-        },
-        {
-          "sha": "48dd220",
-          "message": "Bump version to beta 1\n\nRebuild packages",
-          "author": "Luc",
-          "date": "2024-12-18T03:08:09+00:00"
-        },
-        {
-          "sha": "68501a1",
-          "message": "Add SENSOR:  to verbose trigger",
-          "author": "Luc",
-          "date": "2024-12-17T23:56:53+00:00"
-        },
-        {
-          "sha": "8858149",
-          "message": "Fix sensor not displayed since reporting is in stream instead of core",
-          "author": "Luc",
-          "date": "2024-12-17T08:33:21+00:00"
         }
       ],
       "commit_activity": [
@@ -1310,23 +1310,23 @@
         },
         {
           "week": "2026-11-22T00:00:00+00:00",
-          "total": 0,
+          "total": 2,
           "days": [
             0,
             0,
             0,
             0,
             0,
-            0,
+            2,
             0
           ]
         },
         {
           "week": "2026-11-29T00:00:00+00:00",
-          "total": 0,
+          "total": 3,
           "days": [
-            0,
-            0,
+            1,
+            2,
             0,
             0,
             0,
@@ -1337,11 +1337,11 @@
       ]
     },
     "statistics": {
-      "size": 147525,
-      "stars": 903,
+      "size": 148768,
+      "stars": 904,
       "forks": 359,
       "open_issues": 13,
-      "watchers": 903,
+      "watchers": 904,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
     },

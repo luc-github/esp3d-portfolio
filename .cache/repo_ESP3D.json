@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795928207.7312064,
+  "timestamp": 1796016901.8342907,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -7,7 +7,7 @@
     "url": "https://github.com/luc-github/ESP3D",
     "language": "C",
     "created_at": "2015-04-16T13:47:44+00:00",
-    "updated_at": "2026-11-28T02:34:24+00:00",
+    "updated_at": "2026-11-30T03:47:10+00:00",
     "branches": [
       {
         "name": "3.0",
@@ -21,6 +21,20 @@
         },
         "protected": false,
         "issues": [
+          {
+            "number": 1156,
+            "title": "Fix/stream clients auth for https://github.com/luc-github/ESP3D/security/advisories/GHSA-fr7r-qv3v-233q",
+            "body": "Authenticate stream clients and /ws, bump to 3.1.4\nStream clients (telnet, /wsdata, Bluetooth, USB CDC, serial bridge)\nnow require authentication when AUTHENTICATION_FEATURE is enabled:\n- a guest gets \"error: authentication required\" and nothing is\n  forwarded to the machine; [ESP500] logs in and out per client\n- /wsdata: guests cannot read or write files over the binary protocol\n- /ws: the terminal socket follows the HTTP session (ESPSESSIONID)\n  and stops receiving the output when that session is revoked\n- new stream session timeout ([ESP510]STREAM=, Stream_session_timeout\n  in esp3dcnf.ini, 0 = no timeout); a transfer is closed when its\n  session is lost\n\n[ESP510]\n- syntax: HTTP=<min> STREAM=<min>; the old [ESP510]<min> still sets\n  the HTTP timeout\n- both values are checked before anything is written\n- JSON reply: {\"HTTP\":\"x\",\"STREAM\":\"y\"}\n\nWebsocket protocol V1 alignment with ESP3D-X\n- /wsdata:\n  - one welcome frame \"Welcome to ESP3D V<version>...\"\n  - TEXT frames are valid UTF-8: a split character is kept for the\n    next frame, invalid bytes become '?'\n  - empty lines are dropped, and '\\r' ends a line\n- /ws:\n  - PING: is read-only and reports the socket's own session\n  - PONG:<millis> without authentication or with HTTP timeout 0\n- /command accepts PING=Yes, as sent by the WebUI\n\nOther\n- ESP420: fix the build when SD_DEVICE is not ESP_SDIO\n- debug builds: version ends with \"-DEBUG\", and the firmware file\n  is renamed\n- fix the Sesion_timeout typo in esp3dcnf.ini\n- docs: authentication, commands, websocket protocol\n- ws_transfer_test.py: authentication and the new welcome frame\n- Fix some typos\n- add esp32_s3_touch_lcd147 usb-cdc example implementation",
+            "state": "open",
+            "created_at": "2026-11-30T02:52:02+00:00",
+            "updated_at": "2026-11-30T02:52:02+00:00",
+            "closed_at": null,
+            "url": "https://github.com/luc-github/ESP3D/pull/1156",
+            "is_pr": true,
+            "labels": [],
+            "priority": "normal",
+            "assignee": null
+          },
           {
             "number": 1153,
             "title": "Update Orcaslicer pluggin to support V3.X",
@@ -1256,11 +1270,11 @@
       ]
     },
     "statistics": {
-      "size": 141653,
-      "stars": 2013,
-      "forks": 500,
-      "open_issues": 7,
-      "watchers": 2013,
+      "size": 141796,
+      "stars": 2015,
+      "forks": 502,
+      "open_issues": 8,
+      "watchers": 2015,
       "default_branch": "3.1",
       "license": "GNU General Public License v3.0"
     },
