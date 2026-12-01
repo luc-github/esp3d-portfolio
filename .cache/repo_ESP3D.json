@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796016901.8342907,
+  "timestamp": 1796131907.282562,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -21,20 +21,6 @@
         },
         "protected": false,
         "issues": [
-          {
-            "number": 1156,
-            "title": "Fix/stream clients auth for https://github.com/luc-github/ESP3D/security/advisories/GHSA-fr7r-qv3v-233q",
-            "body": "Authenticate stream clients and /ws, bump to 3.1.4\nStream clients (telnet, /wsdata, Bluetooth, USB CDC, serial bridge)\nnow require authentication when AUTHENTICATION_FEATURE is enabled:\n- a guest gets \"error: authentication required\" and nothing is\n  forwarded to the machine; [ESP500] logs in and out per client\n- /wsdata: guests cannot read or write files over the binary protocol\n- /ws: the terminal socket follows the HTTP session (ESPSESSIONID)\n  and stops receiving the output when that session is revoked\n- new stream session timeout ([ESP510]STREAM=, Stream_session_timeout\n  in esp3dcnf.ini, 0 = no timeout); a transfer is closed when its\n  session is lost\n\n[ESP510]\n- syntax: HTTP=<min> STREAM=<min>; the old [ESP510]<min> still sets\n  the HTTP timeout\n- both values are checked before anything is written\n- JSON reply: {\"HTTP\":\"x\",\"STREAM\":\"y\"}\n\nWebsocket protocol V1 alignment with ESP3D-X\n- /wsdata:\n  - one welcome frame \"Welcome to ESP3D V<version>...\"\n  - TEXT frames are valid UTF-8: a split character is kept for the\n    next frame, invalid bytes become '?'\n  - empty lines are dropped, and '\\r' ends a line\n- /ws:\n  - PING: is read-only and reports the socket's own session\n  - PONG:<millis> without authentication or with HTTP timeout 0\n- /command accepts PING=Yes, as sent by the WebUI\n\nOther\n- ESP420: fix the build when SD_DEVICE is not ESP_SDIO\n- debug builds: version ends with \"-DEBUG\", and the firmware file\n  is renamed\n- fix the Sesion_timeout typo in esp3dcnf.ini\n- docs: authentication, commands, websocket protocol\n- ws_transfer_test.py: authentication and the new welcome frame\n- Fix some typos\n- add esp32_s3_touch_lcd147 usb-cdc example implementation",
-            "state": "open",
-            "created_at": "2026-11-30T02:52:02+00:00",
-            "updated_at": "2026-11-30T02:52:02+00:00",
-            "closed_at": null,
-            "url": "https://github.com/luc-github/ESP3D/pull/1156",
-            "is_pr": true,
-            "labels": [],
-            "priority": "normal",
-            "assignee": null
-          },
           {
             "number": 1153,
             "title": "Update Orcaslicer pluggin to support V3.X",
@@ -179,7 +165,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 597,
+        "contributions": 607,
         "url": "https://github.com/luc-github"
       },
       {
@@ -266,6 +252,54 @@
     "activity": {
       "recent_commits": [
         {
+          "sha": "fa95189",
+          "message": "Implement the complete WebSocket V1 binary protocol on /wsdata\n\nAlign the data WebSocket with docs/websockets_protocol_V1_0.md (consensus\nwith ESP3D-X, discussions-consensus/esp3d_answer4_2026-12-01.md).\n\n- Download: SD -> DS (file size) -> DP / PD stop-and-wait, NK restart from\n  a packet id, ED / DE; an empty file gives DS then ED\n- RS during a transfer: state + path + name + total + processed + last id\n  (idle: O + version 1)\n- UP: resent last id acknowledged again without writing, out-of-sequence id\n  refused (PU E, upload kept), write error aborts the upload\n- EU: size checked against SU, mismatch -> UE E and partial file removed\n- Abort (CM A, disconnection, session lost, error): file closed, file\n  system and slot freed, partial upload removed, download source untouched\n- 30 s transfer timeout without binary frame from the owner\n  (ESP3D_WS_TRANSFER_TIMEOUT_MS), 1024-byte packets\n  (ESP3D_WS_TRANSFER_PACKET_SIZE)\n- Path rules: existing directory required, file overwritten, 511 chars max,\n  /fs or /sd prefix; guest refusal per the spec table\n- Transfer state also initialized on SD-only configurations\n\nOther changes:\n- mDNS: _websocket._tcp TXT subprotocol is the data server subprotocol\n  (esp3d-v1), was hardcoded \"arduino\"\n- wsterm.html: host, profile, port / path per profile and remote dir\n  remembered, command history (up / down arrows, 50 entries), real line\n  breaks with an optional \"Show \\r \\n\" marker display for the whole log,\n  title no longer ESP3D-X\n- platformIO/extra_script.py: restore the build variant configuration\n  (ESP3D_VARIANT_DIR) lost in merge db82a53b; since then every variant\n  built configuration.h\n- Remove .github/ci/build-esp3d.sh, replaced by tools/build_variants\n\nBuilt with tools/build_variants: esp32-full, esp32s3-full, esp8266-full,\nesp32-default, esp32-sdfat2, esp32-minimal. Transfer roundtrip not yet\ntested on hardware.",
+          "author": "Luc",
+          "date": "2026-12-01T06:49:17+00:00"
+        },
+        {
+          "sha": "3a977b9",
+          "message": "Update build-variants.yml",
+          "author": "Luc",
+          "date": "2026-11-30T15:29:27+00:00"
+        },
+        {
+          "sha": "c182ff8",
+          "message": "Update .gitignore",
+          "author": "Luc",
+          "date": "2026-11-30T15:08:15+00:00"
+        },
+        {
+          "sha": "db82a53",
+          "message": "Merge branch '3.1' of https://github.com/luc-github/ESP3D into 3.1",
+          "author": "Luc",
+          "date": "2026-11-30T15:04:47+00:00"
+        },
+        {
+          "sha": "bab92f7",
+          "message": "Update platformio.ini\n\nAdd USB-CDC sample with ESP32-S3-Xiao",
+          "author": "Luc",
+          "date": "2026-11-30T14:56:05+00:00"
+        },
+        {
+          "sha": "fa5893c",
+          "message": "Add build variants system and replace CI workflows\n\nBuild several configuration.h variants one after the other, locally or in\nCI, with a memory/flash report (tools/build_variants).\n\n- variants.py: catalog of variants (PlatformIO envs + configuration.h\n  overrides, grouped by feature sets), 1 Arduino compatibility check per\n  chip family with pinned arduino-cli 1.1.1, esp32 core 3.0.4 and esp8266\n  core 3.1.1\n- build_variants.py: generates a copy of configuration.h per variant,\n  incremental builds, ELF memory analysis, size_summary.txt, report.md/json\n  and size delta against the previous build\n- Docker image (--docker): isolated toolchains, build on a copy of the\n  sources so the PC stays usable during the build\n- esp3d_config.h / extra_script.py: use the generated configuration when\n  ESP3D_VARIANT_BUILD is defined\n\nCI: build-variants.yml replaces build-ci.yml and cron-ci.yml\n- pull request opened/reopened/ready for review and release tags: all variants\n- branch push: 3 \"light\" complex variants (ESP32, ESP32-S3, ESP8266)\n- manual run with a selection, merged memory report as artifact\n\nFixes found by the variants:\n- sanity check: BUZZER_DEVICE needs ESP3D_BUZZER_PIN\n- sanity check: Bluetooth with WiFi needs PSRAM (BOARD_HAS_PSRAM)\n- esp32-TTGO_T_Display env: ignore esp32-usb-serial\n- new envs: esp32-wrover (PSRAM, 8MB, WiFi + Bluetooth) and\n  esp32-bt-only (single 3MB app partition, no OTA)",
+          "author": "Luc",
+          "date": "2026-11-30T14:19:58+00:00"
+        },
+        {
+          "sha": "dac5b85",
+          "message": "Update mks_service.cpp\n\nFix dependcy to telnet",
+          "author": "Luc",
+          "date": "2026-11-30T08:46:47+00:00"
+        },
+        {
+          "sha": "a7349e7",
+          "message": "Fix/stream clients auth for https://github.com/luc-github/ESP3D/security/advisories/GHSA-fr7r-qv3v-233q (#1156)\n\n* Add support for sp32_s3_touch_lcd147 usb-cdc\n\n* Fix typo for ESP8266\n\nUpdate ESP32 USB sanity check\n\n* Update ESP420.cpp\n\nFix typo\n\n* Authenticate stream clients and /ws, bump to 3.1.4\n\nStream clients (telnet, /wsdata, Bluetooth, USB CDC, serial bridge)\nnow require authentication when AUTHENTICATION_FEATURE is enabled:\n- a guest gets \"error: authentication required\" and nothing is\n  forwarded to the machine; [ESP500] logs in and out per client\n- /wsdata: guests cannot read or write files over the binary protocol\n- /ws: the terminal socket follows the HTTP session (ESPSESSIONID)\n  and stops receiving the output when that session is revoked\n- new stream session timeout ([ESP510]STREAM=, Stream_session_timeout\n  in esp3dcnf.ini, 0 = no timeout); a transfer is closed when its\n  session is lost\n\n[ESP510]\n- syntax: HTTP=<min> STREAM=<min>; the old [ESP510]<min> still sets\n  the HTTP timeout\n- both values are checked before anything is written\n- JSON reply: {\"HTTP\":\"x\",\"STREAM\":\"y\"}\n\nWebsocket protocol V1 alignment with ESP3D-X\n- /wsdata:\n  - one welcome frame \"Welcome to ESP3D V<version>...\"\n  - TEXT frames are valid UTF-8: a split character is kept for the\n    next frame, invalid bytes become '?'\n  - empty lines are dropped, and '\\r' ends a line\n- /ws:\n  - PING: is read-only and reports the socket's own session\n  - PONG:<millis> without authentication or with HTTP timeout 0\n- /command accepts PING=Yes, as sent by the WebUI\n\nOther\n- ESP420: fix the build when SD_DEVICE is not ESP_SDIO\n- debug builds: version ends with \"-DEBUG\", and the firmware file\n  is renamed\n- fix the Sesion_timeout typo in esp3dcnf.ini\n- docs: authentication, commands, websocket protocol\n- ws_transfer_test.py: authentication and the new welcome frame\n\n* Sync with some documents of ESP3D-X",
+          "author": "Luc",
+          "date": "2026-11-30T14:57:14+00:00"
+        },
+        {
           "sha": "fc86a86",
           "message": "Update donation link in README.md\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
           "author": "Luc",
@@ -276,6 +310,18 @@
           "message": "Update README.md\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
           "author": "Luc",
           "date": "2026-11-05T13:51:13+00:00"
+        },
+        {
+          "sha": "dfbf76f",
+          "message": "Fix typo for ESP8266\n\nUpdate ESP32 USB sanity check",
+          "author": "Luc",
+          "date": "2026-11-03T03:38:06+00:00"
+        },
+        {
+          "sha": "310f9e4",
+          "message": "Add support for sp32_s3_touch_lcd147 usb-cdc",
+          "author": "Luc",
+          "date": "2026-11-03T03:33:21+00:00"
         },
         {
           "sha": "8cbc5e9",
@@ -528,66 +574,6 @@
           "message": "Bump firmware version from 3.0.1 to 3.0.2dev\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
           "author": "Luc",
           "date": "2025-12-17T05:28:13+00:00"
-        },
-        {
-          "sha": "51971e4",
-          "message": "Revise README for ESP3D V3.0 updates\n\nUpdated README.md to reflect changes in ESP3D version and added relevant badges.\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
-          "author": "Luc",
-          "date": "2025-12-17T03:31:50+00:00"
-        },
-        {
-          "sha": "ee0dafa",
-          "message": "Change development badge color to green\n\nUpdated the development badge color to green in README.md.\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
-          "author": "Luc",
-          "date": "2025-12-17T03:11:43+00:00"
-        },
-        {
-          "sha": "2f7dd32",
-          "message": "Update README.md\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
-          "author": "Luc",
-          "date": "2025-12-17T03:09:15+00:00"
-        },
-        {
-          "sha": "c644994",
-          "message": "Update info.json",
-          "author": "Luc",
-          "date": "2025-12-17T03:03:28+00:00"
-        },
-        {
-          "sha": "1691de4",
-          "message": "Merge branch '3.0' of https://github.com/luc-github/ESP3D into 3.0",
-          "author": "Luc",
-          "date": "2025-12-16T03:19:24+00:00"
-        },
-        {
-          "sha": "22e903b",
-          "message": "Prepare release",
-          "author": "Luc",
-          "date": "2025-12-16T03:19:09+00:00"
-        },
-        {
-          "sha": "2f51b8b",
-          "message": "Bump node-forge from 1.3.1 to 1.3.2 in /embedded (#1106)\n\nBumps [node-forge](https://github.com/digitalbazaar/forge) from 1.3.1 to 1.3.2.\n- [Changelog](https://github.com/digitalbazaar/forge/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/digitalbazaar/forge/compare/v1.3.1...v1.3.2)\n\n---\nupdated-dependencies:\n- dependency-name: node-forge\n  dependency-version: 1.3.2\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-          "author": "dependabot[bot]",
-          "date": "2025-11-26T23:42:56+00:00"
-        },
-        {
-          "sha": "76bb41b",
-          "message": "Fix typo in comments",
-          "author": "Luc",
-          "date": "2025-10-31T06:50:35+00:00"
-        },
-        {
-          "sha": "33354ff",
-          "message": "Update esp3d_commands.cpp\n\nTrim space",
-          "author": "Luc",
-          "date": "2025-10-30T23:13:56+00:00"
-        },
-        {
-          "sha": "b64161f",
-          "message": "Fix Baudrate displayed as 0 instead of correct baudrate in [ESP420]\n\nBump version to 3.0.1",
-          "author": "Luc",
-          "date": "2025-10-19T03:31:53+00:00"
         }
       ],
       "commit_activity": [
@@ -1204,11 +1190,11 @@
         },
         {
           "week": "2026-11-01T00:00:00+00:00",
-          "total": 2,
+          "total": 4,
           "days": [
             0,
             0,
-            0,
+            2,
             0,
             2,
             0,
@@ -1256,11 +1242,11 @@
         },
         {
           "week": "2026-11-29T00:00:00+00:00",
-          "total": 0,
+          "total": 7,
           "days": [
             0,
-            0,
-            0,
+            6,
+            1,
             0,
             0,
             0,
@@ -1270,10 +1256,10 @@
       ]
     },
     "statistics": {
-      "size": 141796,
+      "size": 141833,
       "stars": 2015,
-      "forks": 502,
-      "open_issues": 8,
+      "forks": 503,
+      "open_issues": 7,
       "watchers": 2015,
       "default_branch": "3.1",
       "license": "GNU General Public License v3.0"

@@ -22,30 +22,6 @@
           "protected": false,
           "issues": [
             {
-              "number": 1156,
-              "title": "Fix/stream clients auth for https://github.com/luc-github/ESP3D/security/advisories/GHSA-fr7r-qv3v-233q",
-              "body": "Authenticate stream clients and /ws, bump to 3.1.4\nStream clients (telnet, /wsdata, Bluetooth, USB CDC, serial bridge)\nnow require authentication when AUTHENTICATION_FEATURE is enabled:\n- a guest gets \"error: authentication required\" and nothing is\n  forwarded to the machine; [ESP500] logs in and out per client\n- /wsdata: guests cannot read or write files over the binary protocol\n- /ws: the terminal socket follows the HTTP session (ESPSESSIONID)\n  and stops receiving the output when that session is revoked\n- new stream session timeout ([ESP510]STREAM=, Stream_session_timeout\n  in esp3dcnf.ini, 0 = no timeout); a transfer is closed when its\n  session is lost\n\n[ESP510]\n- syntax: HTTP=<min> STREAM=<min>; the old [ESP510]<min> still sets\n  the HTTP timeout\n- both values are checked before anything is written\n- JSON reply: {\"HTTP\":\"x\",\"STREAM\":\"y\"}\n\nWebsocket protocol V1 alignment with ESP3D-X\n- /wsdata:\n  - one welcome frame \"Welcome to ESP3D V<version>...\"\n  - TEXT frames are valid UTF-8: a split character is kept for the\n    next frame, invalid bytes become '?'\n  - empty lines are dropped, and '\\r' ends a line\n- /ws:\n  - PING: is read-only and reports the socket's own session\n  - PONG:<millis> without authentication or with HTTP timeout 0\n- /command accepts PING=Yes, as sent by the WebUI\n\nOther\n- ESP420: fix the build when SD_DEVICE is not ESP_SDIO\n- debug builds: version ends with \"-DEBUG\", and the firmware file\n  is renamed\n- fix the Sesion_timeout typo in esp3dcnf.ini\n- docs: authentication, commands, websocket protocol\n- ws_transfer_test.py: authentication and the new welcome frame\n- Fix some typos\n- add esp32_s3_touch_lcd147 usb-cdc example implementation",
-              "state": "open",
-              "created_at": "2026-11-30T02:52:02+00:00",
-              "updated_at": "2026-11-30T02:52:02+00:00",
-              "closed_at": null,
-              "url": "https://github.com/luc-github/ESP3D/pull/1156",
-              "is_pr": true,
-              "labels": [],
-              "priority": "normal",
-              "assignee": null,
-              "age_days": 0,
-              "days_since_update": 0,
-              "is_stale": false,
-              "is_recent": true,
-              "activity_status": "active",
-              "size_estimate": "large",
-              "complexity": "low",
-              "related_issues": [],
-              "suggested_priority": "medium",
-              "lifecycle_stage": "new"
-            },
-            {
               "number": 1153,
               "title": "Update Orcaslicer pluggin to support V3.X",
               "body": "related to \nhttps://github.com/luc-github/ESP3D/pull/1149\n\nOngoing work - not yet tested : https://github.com/luc-github/OrcaSlicer/commit/78ea0786b506253f84d2da8f91b24b63e9dd2e19",
@@ -65,8 +41,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 27,
-              "days_since_update": 27,
+              "age_days": 28,
+              "days_since_update": 28,
               "is_stale": false,
               "is_recent": false,
               "activity_status": "inactive",
@@ -100,11 +76,11 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 30,
-              "days_since_update": 30,
-              "is_stale": false,
+              "age_days": 31,
+              "days_since_update": 31,
+              "is_stale": true,
               "is_recent": false,
-              "activity_status": "inactive",
+              "activity_status": "stale",
               "size_estimate": "medium",
               "complexity": "medium",
               "related_issues": [],
@@ -128,8 +104,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1376,
-              "days_since_update": 239,
+              "age_days": 1378,
+              "days_since_update": 241,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -156,8 +132,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 3060,
-              "days_since_update": 298,
+              "age_days": 3062,
+              "days_since_update": 299,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -185,8 +161,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1586,
-              "days_since_update": 613,
+              "age_days": 1587,
+              "days_since_update": 615,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -214,8 +190,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2135,
-              "days_since_update": 762,
+              "age_days": 2136,
+              "days_since_update": 764,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -242,8 +218,8 @@
               ],
               "priority": "normal",
               "assignee": "luc-github",
-              "age_days": 2127,
-              "days_since_update": 999,
+              "age_days": 2129,
+              "days_since_update": 1000,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -255,28 +231,27 @@
             }
           ],
           "issue_summary": {
-            "total": 8,
-            "open": 8,
+            "total": 7,
+            "open": 7,
             "closed": 0,
             "priorities": {
-              "normal": 8
+              "normal": 7
             },
             "ages": {
-              "recent": 1,
-              "active": 2,
-              "stale": 5
+              "recent": 0,
+              "active": 1,
+              "stale": 6
             },
             "complexity": {
-              "low": 1,
               "medium": 7
             },
             "size": {
-              "large": 3,
               "small": 2,
-              "medium": 3
+              "medium": 3,
+              "large": 2
             },
             "lifecycle": {
-              "new": 7,
+              "new": 6,
               "in_progress": 1
             }
           }
@@ -285,7 +260,7 @@
       "contributors": [
         {
           "login": "luc-github",
-          "contributions": 597,
+          "contributions": 607,
           "url": "https://github.com/luc-github"
         },
         {
@@ -372,6 +347,54 @@
       "activity": {
         "recent_commits": [
           {
+            "sha": "fa95189",
+            "message": "Implement the complete WebSocket V1 binary protocol on /wsdata\n\nAlign the data WebSocket with docs/websockets_protocol_V1_0.md (consensus\nwith ESP3D-X, discussions-consensus/esp3d_answer4_2026-12-01.md).\n\n- Download: SD -> DS (file size) -> DP / PD stop-and-wait, NK restart from\n  a packet id, ED / DE; an empty file gives DS then ED\n- RS during a transfer: state + path + name + total + processed + last id\n  (idle: O + version 1)\n- UP: resent last id acknowledged again without writing, out-of-sequence id\n  refused (PU E, upload kept), write error aborts the upload\n- EU: size checked against SU, mismatch -> UE E and partial file removed\n- Abort (CM A, disconnection, session lost, error): file closed, file\n  system and slot freed, partial upload removed, download source untouched\n- 30 s transfer timeout without binary frame from the owner\n  (ESP3D_WS_TRANSFER_TIMEOUT_MS), 1024-byte packets\n  (ESP3D_WS_TRANSFER_PACKET_SIZE)\n- Path rules: existing directory required, file overwritten, 511 chars max,\n  /fs or /sd prefix; guest refusal per the spec table\n- Transfer state also initialized on SD-only configurations\n\nOther changes:\n- mDNS: _websocket._tcp TXT subprotocol is the data server subprotocol\n  (esp3d-v1), was hardcoded \"arduino\"\n- wsterm.html: host, profile, port / path per profile and remote dir\n  remembered, command history (up / down arrows, 50 entries), real line\n  breaks with an optional \"Show \\r \\n\" marker display for the whole log,\n  title no longer ESP3D-X\n- platformIO/extra_script.py: restore the build variant configuration\n  (ESP3D_VARIANT_DIR) lost in merge db82a53b; since then every variant\n  built configuration.h\n- Remove .github/ci/build-esp3d.sh, replaced by tools/build_variants\n\nBuilt with tools/build_variants: esp32-full, esp32s3-full, esp8266-full,\nesp32-default, esp32-sdfat2, esp32-minimal. Transfer roundtrip not yet\ntested on hardware.",
+            "author": "Luc",
+            "date": "2026-12-01T06:49:17+00:00"
+          },
+          {
+            "sha": "3a977b9",
+            "message": "Update build-variants.yml",
+            "author": "Luc",
+            "date": "2026-11-30T15:29:27+00:00"
+          },
+          {
+            "sha": "c182ff8",
+            "message": "Update .gitignore",
+            "author": "Luc",
+            "date": "2026-11-30T15:08:15+00:00"
+          },
+          {
+            "sha": "db82a53",
+            "message": "Merge branch '3.1' of https://github.com/luc-github/ESP3D into 3.1",
+            "author": "Luc",
+            "date": "2026-11-30T15:04:47+00:00"
+          },
+          {
+            "sha": "bab92f7",
+            "message": "Update platformio.ini\n\nAdd USB-CDC sample with ESP32-S3-Xiao",
+            "author": "Luc",
+            "date": "2026-11-30T14:56:05+00:00"
+          },
+          {
+            "sha": "fa5893c",
+            "message": "Add build variants system and replace CI workflows\n\nBuild several configuration.h variants one after the other, locally or in\nCI, with a memory/flash report (tools/build_variants).\n\n- variants.py: catalog of variants (PlatformIO envs + configuration.h\n  overrides, grouped by feature sets), 1 Arduino compatibility check per\n  chip family with pinned arduino-cli 1.1.1, esp32 core 3.0.4 and esp8266\n  core 3.1.1\n- build_variants.py: generates a copy of configuration.h per variant,\n  incremental builds, ELF memory analysis, size_summary.txt, report.md/json\n  and size delta against the previous build\n- Docker image (--docker): isolated toolchains, build on a copy of the\n  sources so the PC stays usable during the build\n- esp3d_config.h / extra_script.py: use the generated configuration when\n  ESP3D_VARIANT_BUILD is defined\n\nCI: build-variants.yml replaces build-ci.yml and cron-ci.yml\n- pull request opened/reopened/ready for review and release tags: all variants\n- branch push: 3 \"light\" complex variants (ESP32, ESP32-S3, ESP8266)\n- manual run with a selection, merged memory report as artifact\n\nFixes found by the variants:\n- sanity check: BUZZER_DEVICE needs ESP3D_BUZZER_PIN\n- sanity check: Bluetooth with WiFi needs PSRAM (BOARD_HAS_PSRAM)\n- esp32-TTGO_T_Display env: ignore esp32-usb-serial\n- new envs: esp32-wrover (PSRAM, 8MB, WiFi + Bluetooth) and\n  esp32-bt-only (single 3MB app partition, no OTA)",
+            "author": "Luc",
+            "date": "2026-11-30T14:19:58+00:00"
+          },
+          {
+            "sha": "dac5b85",
+            "message": "Update mks_service.cpp\n\nFix dependcy to telnet",
+            "author": "Luc",
+            "date": "2026-11-30T08:46:47+00:00"
+          },
+          {
+            "sha": "a7349e7",
+            "message": "Fix/stream clients auth for https://github.com/luc-github/ESP3D/security/advisories/GHSA-fr7r-qv3v-233q (#1156)\n\n* Add support for sp32_s3_touch_lcd147 usb-cdc\n\n* Fix typo for ESP8266\n\nUpdate ESP32 USB sanity check\n\n* Update ESP420.cpp\n\nFix typo\n\n* Authenticate stream clients and /ws, bump to 3.1.4\n\nStream clients (telnet, /wsdata, Bluetooth, USB CDC, serial bridge)\nnow require authentication when AUTHENTICATION_FEATURE is enabled:\n- a guest gets \"error: authentication required\" and nothing is\n  forwarded to the machine; [ESP500] logs in and out per client\n- /wsdata: guests cannot read or write files over the binary protocol\n- /ws: the terminal socket follows the HTTP session (ESPSESSIONID)\n  and stops receiving the output when that session is revoked\n- new stream session timeout ([ESP510]STREAM=, Stream_session_timeout\n  in esp3dcnf.ini, 0 = no timeout); a transfer is closed when its\n  session is lost\n\n[ESP510]\n- syntax: HTTP=<min> STREAM=<min>; the old [ESP510]<min> still sets\n  the HTTP timeout\n- both values are checked before anything is written\n- JSON reply: {\"HTTP\":\"x\",\"STREAM\":\"y\"}\n\nWebsocket protocol V1 alignment with ESP3D-X\n- /wsdata:\n  - one welcome frame \"Welcome to ESP3D V<version>...\"\n  - TEXT frames are valid UTF-8: a split character is kept for the\n    next frame, invalid bytes become '?'\n  - empty lines are dropped, and '\\r' ends a line\n- /ws:\n  - PING: is read-only and reports the socket's own session\n  - PONG:<millis> without authentication or with HTTP timeout 0\n- /command accepts PING=Yes, as sent by the WebUI\n\nOther\n- ESP420: fix the build when SD_DEVICE is not ESP_SDIO\n- debug builds: version ends with \"-DEBUG\", and the firmware file\n  is renamed\n- fix the Sesion_timeout typo in esp3dcnf.ini\n- docs: authentication, commands, websocket protocol\n- ws_transfer_test.py: authentication and the new welcome frame\n\n* Sync with some documents of ESP3D-X",
+            "author": "Luc",
+            "date": "2026-11-30T14:57:14+00:00"
+          },
+          {
             "sha": "fc86a86",
             "message": "Update donation link in README.md\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
             "author": "Luc",
@@ -382,6 +405,18 @@
             "message": "Update README.md\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
             "author": "Luc",
             "date": "2026-11-05T13:51:13+00:00"
+          },
+          {
+            "sha": "dfbf76f",
+            "message": "Fix typo for ESP8266\n\nUpdate ESP32 USB sanity check",
+            "author": "Luc",
+            "date": "2026-11-03T03:38:06+00:00"
+          },
+          {
+            "sha": "310f9e4",
+            "message": "Add support for sp32_s3_touch_lcd147 usb-cdc",
+            "author": "Luc",
+            "date": "2026-11-03T03:33:21+00:00"
           },
           {
             "sha": "8cbc5e9",
@@ -634,66 +669,6 @@
             "message": "Bump firmware version from 3.0.1 to 3.0.2dev\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
             "author": "Luc",
             "date": "2025-12-17T05:28:13+00:00"
-          },
-          {
-            "sha": "51971e4",
-            "message": "Revise README for ESP3D V3.0 updates\n\nUpdated README.md to reflect changes in ESP3D version and added relevant badges.\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
-            "author": "Luc",
-            "date": "2025-12-17T03:31:50+00:00"
-          },
-          {
-            "sha": "ee0dafa",
-            "message": "Change development badge color to green\n\nUpdated the development badge color to green in README.md.\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
-            "author": "Luc",
-            "date": "2025-12-17T03:11:43+00:00"
-          },
-          {
-            "sha": "2f7dd32",
-            "message": "Update README.md\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
-            "author": "Luc",
-            "date": "2025-12-17T03:09:15+00:00"
-          },
-          {
-            "sha": "c644994",
-            "message": "Update info.json",
-            "author": "Luc",
-            "date": "2025-12-17T03:03:28+00:00"
-          },
-          {
-            "sha": "1691de4",
-            "message": "Merge branch '3.0' of https://github.com/luc-github/ESP3D into 3.0",
-            "author": "Luc",
-            "date": "2025-12-16T03:19:24+00:00"
-          },
-          {
-            "sha": "22e903b",
-            "message": "Prepare release",
-            "author": "Luc",
-            "date": "2025-12-16T03:19:09+00:00"
-          },
-          {
-            "sha": "2f51b8b",
-            "message": "Bump node-forge from 1.3.1 to 1.3.2 in /embedded (#1106)\n\nBumps [node-forge](https://github.com/digitalbazaar/forge) from 1.3.1 to 1.3.2.\n- [Changelog](https://github.com/digitalbazaar/forge/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/digitalbazaar/forge/compare/v1.3.1...v1.3.2)\n\n---\nupdated-dependencies:\n- dependency-name: node-forge\n  dependency-version: 1.3.2\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-            "author": "dependabot[bot]",
-            "date": "2025-11-26T23:42:56+00:00"
-          },
-          {
-            "sha": "76bb41b",
-            "message": "Fix typo in comments",
-            "author": "Luc",
-            "date": "2025-10-31T06:50:35+00:00"
-          },
-          {
-            "sha": "33354ff",
-            "message": "Update esp3d_commands.cpp\n\nTrim space",
-            "author": "Luc",
-            "date": "2025-10-30T23:13:56+00:00"
-          },
-          {
-            "sha": "b64161f",
-            "message": "Fix Baudrate displayed as 0 instead of correct baudrate in [ESP420]\n\nBump version to 3.0.1",
-            "author": "Luc",
-            "date": "2025-10-19T03:31:53+00:00"
           }
         ],
         "commit_activity": [
@@ -1310,11 +1285,11 @@
           },
           {
             "week": "2026-11-01T00:00:00+00:00",
-            "total": 2,
+            "total": 4,
             "days": [
               0,
               0,
-              0,
+              2,
               0,
               2,
               0,
@@ -1362,11 +1337,11 @@
           },
           {
             "week": "2026-11-29T00:00:00+00:00",
-            "total": 0,
+            "total": 7,
             "days": [
               0,
-              0,
-              0,
+              6,
+              1,
               0,
               0,
               0,
@@ -1376,10 +1351,10 @@
         ]
       },
       "statistics": {
-        "size": 141796,
+        "size": 141833,
         "stars": 2015,
-        "forks": 502,
-        "open_issues": 8,
+        "forks": 503,
+        "open_issues": 7,
         "watchers": 2015,
         "default_branch": "3.1",
         "license": "GNU General Public License v3.0"
@@ -1434,8 +1409,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 239,
-              "days_since_update": 239,
+              "age_days": 240,
+              "days_since_update": 240,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1499,8 +1474,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 36,
-              "days_since_update": 36,
+              "age_days": 38,
+              "days_since_update": 37,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1531,8 +1506,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 37,
-              "days_since_update": 36,
+              "age_days": 38,
+              "days_since_update": 38,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1559,8 +1534,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 239,
-              "days_since_update": 239,
+              "age_days": 240,
+              "days_since_update": 240,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1589,8 +1564,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 617,
-              "days_since_update": 617,
+              "age_days": 619,
+              "days_since_update": 619,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1617,8 +1592,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1762,
-              "days_since_update": 709,
+              "age_days": 1764,
+              "days_since_update": 710,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2733,7 +2708,7 @@
       "url": "https://github.com/luc-github/ESP3D-WEBUI",
       "language": "JavaScript",
       "created_at": "2017-05-19T07:02:14+00:00",
-      "updated_at": "2026-11-29T18:37:12+00:00",
+      "updated_at": "2026-11-30T20:32:23+00:00",
       "branches": [
         {
           "name": "3.0",
@@ -2760,8 +2735,8 @@
               "labels": [],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1,
-              "days_since_update": 0,
+              "age_days": 2,
+              "days_since_update": 1,
               "is_stale": false,
               "is_recent": true,
               "activity_status": "active",
@@ -2784,8 +2759,8 @@
               "labels": [],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2,
-              "days_since_update": 1,
+              "age_days": 3,
+              "days_since_update": 2,
               "is_stale": false,
               "is_recent": true,
               "activity_status": "active",
@@ -2812,8 +2787,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 23,
-              "days_since_update": 23,
+              "age_days": 25,
+              "days_since_update": 25,
               "is_stale": false,
               "is_recent": false,
               "activity_status": "inactive",
@@ -2840,8 +2815,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 23,
-              "days_since_update": 23,
+              "age_days": 25,
+              "days_since_update": 25,
               "is_stale": false,
               "is_recent": false,
               "activity_status": "inactive",
@@ -2868,8 +2843,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 265,
-              "days_since_update": 245,
+              "age_days": 266,
+              "days_since_update": 247,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2900,8 +2875,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 910,
-              "days_since_update": 320,
+              "age_days": 911,
+              "days_since_update": 321,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2926,8 +2901,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 455,
-              "days_since_update": 454,
+              "age_days": 456,
+              "days_since_update": 456,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2955,8 +2930,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1660,
-              "days_since_update": 734,
+              "age_days": 1661,
+              "days_since_update": 736,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2985,8 +2960,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2241,
-              "days_since_update": 777,
+              "age_days": 2242,
+              "days_since_update": 779,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3014,8 +2989,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2321,
-              "days_since_update": 777,
+              "age_days": 2322,
+              "days_since_update": 779,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3042,8 +3017,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1534,
-              "days_since_update": 777,
+              "age_days": 1535,
+              "days_since_update": 779,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3070,8 +3045,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2521,
-              "days_since_update": 1567,
+              "age_days": 2522,
+              "days_since_update": 1569,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3100,8 +3075,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1665,
-              "days_since_update": 1637,
+              "age_days": 1666,
+              "days_since_update": 1639,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -4218,10 +4193,10 @@
       },
       "statistics": {
         "size": 148768,
-        "stars": 904,
+        "stars": 906,
         "forks": 359,
         "open_issues": 13,
-        "watchers": 904,
+        "watchers": 906,
         "default_branch": "3.X",
         "license": "GNU General Public License v3.0"
       },
@@ -4276,8 +4251,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 336,
-              "days_since_update": 20,
+              "age_days": 338,
+              "days_since_update": 22,
               "is_stale": false,
               "is_recent": false,
               "activity_status": "inactive",
@@ -4302,8 +4277,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 777,
-              "days_since_update": 777,
+              "age_days": 779,
+              "days_since_update": 779,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -4330,8 +4305,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 838,
-              "days_since_update": 838,
+              "age_days": 839,
+              "days_since_update": 839,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -4356,8 +4331,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 953,
-              "days_since_update": 839,
+              "age_days": 954,
+              "days_since_update": 840,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9654,8 +9629,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 642,
-              "days_since_update": 642,
+              "age_days": 643,
+              "days_since_update": 643,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9680,8 +9655,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1370,
-              "days_since_update": 1370,
+              "age_days": 1372,
+              "days_since_update": 1372,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9706,8 +9681,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1370,
-              "days_since_update": 1370,
+              "age_days": 1372,
+              "days_since_update": 1372,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11879,8 +11854,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 312,
-              "days_since_update": 280,
+              "age_days": 314,
+              "days_since_update": 281,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11905,8 +11880,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 552,
-              "days_since_update": 552,
+              "age_days": 554,
+              "days_since_update": 554,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11931,8 +11906,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1294,
-              "days_since_update": 1294,
+              "age_days": 1295,
+              "days_since_update": 1295,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11958,8 +11933,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2490,
-              "days_since_update": 2473,
+              "age_days": 2491,
+              "days_since_update": 2475,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -13083,8 +13058,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1294,
-              "days_since_update": 1294,
+              "age_days": 1295,
+              "days_since_update": 1295,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -16615,10 +16590,10 @@
           "label": "Default",
           "is_production": true,
           "last_commit": {
-            "sha": "0511db0",
+            "sha": "c9531ab",
             "message": "Private commit",
             "author": "Private",
-            "date": "2026-11-29T14:55:45+00:00"
+            "date": "2026-12-01T07:38:55+00:00"
           },
           "protected": false,
           "issues": []
@@ -16627,6 +16602,12 @@
       "contributors": [],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "c9531ab",
+            "message": "Private commit",
+            "author": "Private",
+            "date": "2026-12-01T07:38:55+00:00"
+          },
           {
             "sha": "0511db0",
             "message": "Private commit",
@@ -16944,20 +16925,14 @@
             "message": "Private commit",
             "author": "Private",
             "date": "2026-08-03T11:52:00+00:00"
-          },
-          {
-            "sha": "d45219b",
-            "message": "Private commit",
-            "author": "Private",
-            "date": "2026-08-03T07:27:54+00:00"
           }
         ],
         "commit_activity": [],
         "last_commit": {
-          "sha": "0511db0",
+          "sha": "c9531ab",
           "message": "Private commit",
           "author": "Private",
-          "date": "2026-11-29T14:55:45+00:00"
+          "date": "2026-12-01T07:38:55+00:00"
         }
       },
       "statistics": {},
@@ -16967,8 +16942,8 @@
   "rate_limit": {
     "core": {
       "limit": 5000,
-      "remaining": 4815,
-      "reset": "2026-11-30T06:16:43+00:00"
+      "remaining": 4820,
+      "reset": "2026-12-01T14:18:02+00:00"
     }
   },
   "stats": {
@@ -16983,9 +16958,9 @@
         "MDX": 1,
         "Python": 1
       },
-      "total_size": 823077,
-      "total_stars": 3217,
-      "total_forks": 1031,
+      "total_size": 823114,
+      "total_stars": 3219,
+      "total_forks": 1032,
       "branches": {
         "production": 12,
         "development": 4,
@@ -16993,27 +16968,27 @@
       }
     },
     "issues": {
-      "total_count": 39,
-      "open_count": 39,
+      "total_count": 38,
+      "open_count": 38,
       "closed_count": 0,
       "close_rate": 0.0,
-      "avg_age_days": 1003.5041870511297,
+      "avg_age_days": 1031.2406472317684,
       "avg_resolution_time": 0,
       "priority_distribution": {
-        "normal": 39
+        "normal": 38
       },
       "recent_activity": {
-        "last_day": 2,
-        "last_week": 3,
-        "last_month": 7
+        "last_day": 0,
+        "last_week": 2,
+        "last_month": 6
       }
     },
     "activity": {
-      "total_commits": 6,
+      "total_commits": 15,
       "commit_frequency": {
-        "daily": 0.5384615384615384,
-        "weekly": 3.769230769230769,
-        "monthly": 15.076923076923077
+        "daily": 0.5631868131868131,
+        "weekly": 3.942307692307692,
+        "monthly": 15.769230769230768
       },
       "active_contributors": {
         "last_week": 1,
@@ -17029,15 +17004,15 @@
           3,
           2,
           3,
-          7,
-          3,
+          6,
+          4,
           13,
           2,
           2,
           10,
           2,
-          2,
-          2,
+          5,
+          5,
           4,
           3,
           0,
@@ -17054,8 +17029,8 @@
           14,
           3,
           3,
-          4,
-          10,
+          5,
+          11,
           8,
           2,
           8,
@@ -17077,7 +17052,7 @@
           2,
           8,
           9,
-          7,
+          3,
           3,
           5,
           6,
@@ -17097,7 +17072,7 @@
           1,
           1,
           2,
-          4
+          3
         ],
         [
           1,
@@ -17123,7 +17098,7 @@
           0,
           0,
           1,
-          2
+          1
         ],
         [
           3,
@@ -17132,7 +17107,7 @@
           0,
           3,
           12,
-          6,
+          5,
           1,
           5,
           2,
@@ -17181,7 +17156,7 @@
           2,
           8,
           6,
-          5,
+          4,
           2,
           2,
           4,
@@ -17208,8 +17183,8 @@
     "trends": {
       "issue_creation_trend": [
         {
-          "date": "2026-10",
-          "count": 6
+          "date": "2026-11",
+          "count": 5
         },
         {
           "date": "2026-10",
@@ -17237,11 +17212,11 @@
         },
         {
           "date": "2026-04",
-          "count": 2
+          "count": 0
         },
         {
           "date": "2026-03",
-          "count": 1
+          "count": 3
         },
         {
           "date": "2026-02",
@@ -17258,7 +17233,7 @@
       ],
       "issue_resolution_trend": [
         {
-          "date": "2026-10",
+          "date": "2026-11",
           "count": 0
         },
         {
@@ -17497,7 +17472,7 @@
         },
         {
           "date": "2026-11-01",
-          "count": 6
+          "count": 8
         },
         {
           "date": "2026-11-08",
@@ -17513,7 +17488,7 @@
         },
         {
           "date": "2026-11-29",
-          "count": 3
+          "count": 10
         }
       ]
     }
@@ -17521,24 +17496,24 @@
   "activity_ranking": {
     "daily": [
       {
-        "name": "ESP3D-WEBUI",
+        "name": "ESP3D",
         "type": "main",
-        "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
-        "url": "https://github.com/luc-github/ESP3D-WEBUI",
+        "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
+        "url": "https://github.com/luc-github/ESP3D",
         "is_private": false,
         "score": {
-          "commits": 3,
-          "issues": 1,
+          "commits": 7,
+          "issues": 0,
           "comments": 0,
           "period_days": 1,
-          "total": 11
+          "total": 21
         },
         "details": {
-          "commits": 3,
-          "issues": 1,
+          "commits": 7,
+          "issues": 0,
           "comments": 0,
-          "commits_per_day": 3.0,
-          "issues_per_day": 1.0
+          "commits_per_day": 7.0,
+          "issues_per_day": 0.0
         }
       },
       {
@@ -17563,31 +17538,31 @@
         }
       },
       {
-        "name": "ESP3D",
-        "type": "main",
-        "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
-        "url": "https://github.com/luc-github/ESP3D",
-        "is_private": false,
-        "score": {
-          "commits": 0,
-          "issues": 1,
-          "comments": 0,
-          "period_days": 1,
-          "total": 2
-        },
-        "details": {
-          "commits": 0,
-          "issues": 1,
-          "comments": 0,
-          "commits_per_day": 0.0,
-          "issues_per_day": 1.0
-        }
-      },
-      {
         "name": "ESP3DLib",
         "type": "main",
         "description": "ESP3D library for Marlin and ESP32 boards",
         "url": "https://github.com/luc-github/ESP3DLib",
+        "is_private": false,
+        "score": {
+          "commits": 0,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 1,
+          "total": 0
+        },
+        "details": {
+          "commits": 0,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 0.0,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "ESP3D-WEBUI",
+        "type": "main",
+        "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
+        "url": "https://github.com/luc-github/ESP3D-WEBUI",
         "is_private": false,
         "score": {
           "commits": 0,
@@ -17817,6 +17792,27 @@
     ],
     "weekly": [
       {
+        "name": "ESP3D",
+        "type": "main",
+        "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
+        "url": "https://github.com/luc-github/ESP3D",
+        "is_private": false,
+        "score": {
+          "commits": 8,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 7,
+          "total": 24
+        },
+        "details": {
+          "commits": 8,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 1.1428571428571428,
+          "issues_per_day": 0.0
+        }
+      },
+      {
         "name": "ESP3D-WEBUI",
         "type": "main",
         "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
@@ -17844,39 +17840,18 @@
         "url": "",
         "is_private": true,
         "score": {
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "comments": 0,
           "period_days": 7,
-          "total": 3
+          "total": 6
         },
         "details": {
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 0.14285714285714285,
+          "commits_per_day": 0.2857142857142857,
           "issues_per_day": 0.0
-        }
-      },
-      {
-        "name": "ESP3D",
-        "type": "main",
-        "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
-        "url": "https://github.com/luc-github/ESP3D",
-        "is_private": false,
-        "score": {
-          "commits": 0,
-          "issues": 1,
-          "comments": 0,
-          "period_days": 7,
-          "total": 2
-        },
-        "details": {
-          "commits": 0,
-          "issues": 1,
-          "comments": 0,
-          "commits_per_day": 0.0,
-          "issues_per_day": 0.14285714285714285
         }
       },
       {
@@ -18134,6 +18109,27 @@
         }
       },
       {
+        "name": "ESP3D",
+        "type": "main",
+        "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
+        "url": "https://github.com/luc-github/ESP3D",
+        "is_private": false,
+        "score": {
+          "commits": 12,
+          "issues": 1,
+          "comments": 0,
+          "period_days": 30,
+          "total": 38
+        },
+        "details": {
+          "commits": 12,
+          "issues": 1,
+          "comments": 0,
+          "commits_per_day": 0.4,
+          "issues_per_day": 0.03333333333333333
+        }
+      },
+      {
         "name": "ESP3D-WEBUI",
         "type": "main",
         "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
@@ -18152,27 +18148,6 @@
           "comments": 0,
           "commits_per_day": 0.3,
           "issues_per_day": 0.13333333333333333
-        }
-      },
-      {
-        "name": "ESP3D",
-        "type": "main",
-        "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
-        "url": "https://github.com/luc-github/ESP3D",
-        "is_private": false,
-        "score": {
-          "commits": 2,
-          "issues": 2,
-          "comments": 0,
-          "period_days": 30,
-          "total": 10
-        },
-        "details": {
-          "commits": 2,
-          "issues": 2,
-          "comments": 0,
-          "commits_per_day": 0.06666666666666667,
-          "issues_per_day": 0.06666666666666667
         }
       },
       {
@@ -18409,6 +18384,27 @@
     ],
     "yearly": [
       {
+        "name": "ESP3D",
+        "type": "main",
+        "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
+        "url": "https://github.com/luc-github/ESP3D",
+        "is_private": false,
+        "score": {
+          "commits": 54,
+          "issues": 4,
+          "comments": 0,
+          "period_days": 365,
+          "total": 170
+        },
+        "details": {
+          "commits": 54,
+          "issues": 4,
+          "comments": 0,
+          "commits_per_day": 0.14794520547945206,
+          "issues_per_day": 0.010958904109589041
+        }
+      },
+      {
         "name": "Private Project #1",
         "type": "private",
         "description": "",
@@ -18427,27 +18423,6 @@
           "comments": 0,
           "commits_per_day": 0.14794520547945206,
           "issues_per_day": 0.0
-        }
-      },
-      {
-        "name": "ESP3D",
-        "type": "main",
-        "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
-        "url": "https://github.com/luc-github/ESP3D",
-        "is_private": false,
-        "score": {
-          "commits": 50,
-          "issues": 5,
-          "comments": 0,
-          "period_days": 365,
-          "total": 160
-        },
-        "details": {
-          "commits": 50,
-          "issues": 5,
-          "comments": 0,
-          "commits_per_day": 0.136986301369863,
-          "issues_per_day": 0.0136986301369863
         }
       },
       {
