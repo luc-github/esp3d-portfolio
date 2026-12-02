@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796131938.9374964,
+  "timestamp": 1796240077.105568,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -7,7 +7,7 @@
     "url": "https://github.com/luc-github/ESP3D-WEBUI",
     "language": "JavaScript",
     "created_at": "2017-05-19T07:02:14+00:00",
-    "updated_at": "2026-11-30T20:32:23+00:00",
+    "updated_at": "2026-12-02T11:26:27+00:00",
     "branches": [
       {
         "name": "3.0",
@@ -261,7 +261,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 370,
+        "contributions": 371,
         "url": "https://github.com/luc-github"
       },
       {
@@ -332,6 +332,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "002142e",
+          "message": "Make jog distances configurable, validate list settings, add command variables help\n\nJog distances\n- Jog step distances are now set in preferences, one list for X/Y and\n  one for Z (jogdistances, jogdistancesz), plus one for A/B/C on CNC\n  and SandTable (jogdistancesabc, in degrees)\n- CNC lists accept mm and in tags: \"mm;100;10;1;in;1;0.1;0.01\"\n- New JogDistanceSelector component, shared by Jog and JogCNC:\n  vertical selector after X/Y and after Z, dropdown on the extra axes row\n- Printer jog SVG rings and Z bar are generated from the 4 values of\n  each list; label size fits the text length; falls back to default\n  values if a saved list does not have 4 different values\n- Printer step fields show the mm unit\n- Keyboard shortcuts btndistSel+/-, btndistSelZ+/-, btndistSelA+/-\n  replace move_100/move_10/move_1/move_0_1\n- Remove unused JogPlotter.js\n\nList settings validation\n- Text settings with \"separator\" are validated as lists:\n  min_count (default 1, 0 allows an empty list), max_count (default\n  no limit), no empty entries, min/max check each entry value\n- Fixes min/max being applied to the text length for fan, speed and\n  flow rate presets\n- Tooltip shows the expected number of entries (S274-S277)\n- separator/min_count/max_count added to jog lists, preheat\n  temperatures, extruder distances, presets and files filter\n\nCommand variables\n- New probe panel variables: #probe_type#, #probe_max#,\n  #probe_retract#, #probe_retract_dir# (signed to move away from the\n  surface), #probe_feedrate#\n- #selected_axis# defaults to Z like the probe panel\n- Default probe post command now retracts after setting the origin:\n  G10 L20 P0 #selected_axis##probe_thickness#;G91;G0 #selected_axis##probe_retract_dir#;G90\n- Field labels show the variable they set in a tooltip (probe, laser)\n- New \"Commands variables\" terminal menu entry: lists variables with\n  their current value, click inserts the name in the command line;\n  hidden when the target has no variables\n\nDocs\n- docs/preferences.md: list settings format, jog distances, command\n  variables, updated keymap and examples",
+          "author": "Luc",
+          "date": "2026-12-01T13:53:59+00:00"
+        },
         {
           "sha": "603a466",
           "message": "missing files for embedded",
@@ -649,12 +655,6 @@
           "message": "Fix autorefresh ignored in extra content\n\nBump version\nBuild package",
           "author": "Luc",
           "date": "2024-12-25T12:04:11+00:00"
-        },
-        {
-          "sha": "046b037",
-          "message": "Add more supported languages\n\nAdd new scripts to build language packs",
-          "author": "Luc",
-          "date": "2024-12-21T03:02:34+00:00"
         }
       ],
       "commit_activity": [
@@ -1323,11 +1323,11 @@
         },
         {
           "week": "2026-11-29T00:00:00+00:00",
-          "total": 3,
+          "total": 4,
           "days": [
             1,
             2,
-            0,
+            1,
             0,
             0,
             0,
@@ -1337,7 +1337,7 @@
       ]
     },
     "statistics": {
-      "size": 148768,
+      "size": 149994,
       "stars": 906,
       "forks": 359,
       "open_issues": 13,
