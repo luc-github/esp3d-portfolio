@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796387011.8686802,
+  "timestamp": 1796448809.5847156,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -7,7 +7,7 @@
     "url": "https://github.com/luc-github/ESP3D-WEBUI",
     "language": "JavaScript",
     "created_at": "2017-05-19T07:02:14+00:00",
-    "updated_at": "2026-12-02T11:26:27+00:00",
+    "updated_at": "2026-12-04T18:25:05+00:00",
     "branches": [
       {
         "name": "3.0",
@@ -261,7 +261,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 371,
+        "contributions": 372,
         "url": "https://github.com/luc-github"
       },
       {
@@ -332,6 +332,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "694e3fb",
+          "message": "grblHAL MPG mode, rotary axes units, docs layout and dev server axes\n\nUI lock and grblHAL MPG mode\n- Explain UI locks: the connection screen shows \"Processing\" with a\n  Cancel button while a blocking query runs (setUiBusy, all targets)\n- grblHAL: parse |MPG, send 0x87 at connection, MPG badge with its own\n  tooltip, toast on change; error toast for every command sent while\n  the pendant has control (main stream input is dropped, realtime too)\n- Blocking queries fail at once while MPG:1; re-read $13 and $G at MPG:0\n- Tool change panel reads $341 from the stream, again at MPG:0\n- Fix \"processing\" shown on every complete report: |SD:<n> is the card\n  mount state, only |SD:<pct>,<file> is a running job\n- Translations CN133-CN136\n\nCNC units and rotary axes\n- $G at connection (GRBL, grblHAL)\n- grblHAL: axis letters from [AXS:] ($I+), rotary axes from $376 bits,\n  $701 bit 1 handled; every axis after Z rotary until $376 is known\n- Rotary jog in G21 (G20 with $701 bit 1 in modal G20), degrees shown\n- Probe: restore the distance mode and unit of [GC:] at launch, sent\n  again when leaving a probe alarm; dropped on reset\n- grblHAL reset detected for \"GrblHAL ...\" and \"Grbl ...\" welcome lines\n- Fix eventsList: callbacks were stored as JSON copies and never called\n\nJog and status panels\n- Positions shown: WPos and MPos / WPos only / MPos only (setting\n  jogpositions in Interface/Jog, session choice in the panel menu),\n  translations CN137-CN140\n- More right padding on the status panel lists\n\nDocs\n- docs/ organized in api, features, architecture, guides, releases,\n  roadmap, ongoing_reflection, archives; docs/README.md index\n- realtimecmd: GRBL ? ~ !, how realtime commands are sent, MPG mode\n- discussions-consensus/: notes exchanged with ESP3D, ESP3D-X and the\n  grblHAL docker bench\n\nDev server\n- axes=3..6 for the CNC mocks (status, jog, $#, probe, Axisletters,\n  [AXS:]), rotary=all|none|letters for the grblHAL $376 answer, $701\n- npm run menu: number of axes and rotary axes questions",
+          "author": "Luc",
+          "date": "2026-12-05T02:56:20+00:00"
+        },
         {
           "sha": "002142e",
           "message": "Make jog distances configurable, validate list settings, add command variables help\n\nJog distances\n- Jog step distances are now set in preferences, one list for X/Y and\n  one for Z (jogdistances, jogdistancesz), plus one for A/B/C on CNC\n  and SandTable (jogdistancesabc, in degrees)\n- CNC lists accept mm and in tags: \"mm;100;10;1;in;1;0.1;0.01\"\n- New JogDistanceSelector component, shared by Jog and JogCNC:\n  vertical selector after X/Y and after Z, dropdown on the extra axes row\n- Printer jog SVG rings and Z bar are generated from the 4 values of\n  each list; label size fits the text length; falls back to default\n  values if a saved list does not have 4 different values\n- Printer step fields show the mm unit\n- Keyboard shortcuts btndistSel+/-, btndistSelZ+/-, btndistSelA+/-\n  replace move_100/move_10/move_1/move_0_1\n- Remove unused JogPlotter.js\n\nList settings validation\n- Text settings with \"separator\" are validated as lists:\n  min_count (default 1, 0 allows an empty list), max_count (default\n  no limit), no empty entries, min/max check each entry value\n- Fixes min/max being applied to the text length for fan, speed and\n  flow rate presets\n- Tooltip shows the expected number of entries (S274-S277)\n- separator/min_count/max_count added to jog lists, preheat\n  temperatures, extruder distances, presets and files filter\n\nCommand variables\n- New probe panel variables: #probe_type#, #probe_max#,\n  #probe_retract#, #probe_retract_dir# (signed to move away from the\n  surface), #probe_feedrate#\n- #selected_axis# defaults to Z like the probe panel\n- Default probe post command now retracts after setting the origin:\n  G10 L20 P0 #selected_axis##probe_thickness#;G91;G0 #selected_axis##probe_retract_dir#;G90\n- Field labels show the variable they set in a tooltip (probe, laser)\n- New \"Commands variables\" terminal menu entry: lists variables with\n  their current value, click inserts the name in the command line;\n  hidden when the target has no variables\n\nDocs\n- docs/preferences.md: list settings format, jog distances, command\n  variables, updated keymap and examples",
@@ -649,12 +655,6 @@
           "message": "Do not show delete sd command in setting if MKS protocol",
           "author": "Luc",
           "date": "2025-01-19T00:41:57+00:00"
-        },
-        {
-          "sha": "3e0e7d1",
-          "message": "Fix autorefresh ignored in extra content\n\nBump version\nBuild package",
-          "author": "Luc",
-          "date": "2024-12-25T12:04:11+00:00"
         }
       ],
       "commit_activity": [
@@ -1323,7 +1323,7 @@
         },
         {
           "week": "2026-11-29T00:00:00+00:00",
-          "total": 4,
+          "total": 5,
           "days": [
             1,
             2,
@@ -1331,17 +1331,17 @@
             0,
             0,
             0,
-            0
+            1
           ]
         }
       ]
     },
     "statistics": {
-      "size": 149994,
-      "stars": 906,
+      "size": 151247,
+      "stars": 905,
       "forks": 359,
       "open_issues": 13,
-      "watchers": 906,
+      "watchers": 905,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
     },
