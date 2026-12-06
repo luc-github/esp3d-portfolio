@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796448836.7713938,
+  "timestamp": 1796534028.6420467,
   "data": {
     "name": "esp3d.io",
     "type": "main",
@@ -75,7 +75,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 237,
+        "contributions": 240,
         "url": "https://github.com/luc-github"
       },
       {
@@ -126,6 +126,24 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "05f9179",
+          "message": "Sort some docs",
+          "author": "Luc",
+          "date": "2026-12-06T03:40:18+00:00"
+        },
+        {
+          "sha": "35b7bd5",
+          "message": "Update ESP3D_X documentation to reflect latest changes",
+          "author": "Luc",
+          "date": "2026-12-05T15:20:06+00:00"
+        },
+        {
+          "sha": "465657b",
+          "message": "update docs",
+          "author": "Luc",
+          "date": "2026-11-08T13:53:56+00:00"
+        },
         {
           "sha": "4460df6",
           "message": "update esp3d / esp3d-x",
@@ -431,40 +449,9 @@
           "message": "make pages list order consistent with menu order for documentation",
           "author": "Luc",
           "date": "2024-12-16T08:22:05+00:00"
-        },
-        {
-          "sha": "3566a58",
-          "message": "Update index.md",
-          "author": "Luc",
-          "date": "2024-12-09T09:48:44+00:00"
-        },
-        {
-          "sha": "94f237a",
-          "message": "Fix markdown typo",
-          "author": "Luc",
-          "date": "2024-12-05T04:14:19+00:00"
-        },
-        {
-          "sha": "a197646",
-          "message": "Add extensions in Showcases for webui 3.0",
-          "author": "Luc",
-          "date": "2024-11-28T06:59:08+00:00"
         }
       ],
       "commit_activity": [
-        {
-          "week": "2025-12-07T00:00:00+00:00",
-          "total": 0,
-          "days": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
         {
           "week": "2025-12-14T00:00:00+00:00",
           "total": 2,
@@ -1078,9 +1065,9 @@
         },
         {
           "week": "2026-11-08T00:00:00+00:00",
-          "total": 0,
+          "total": 1,
           "days": [
-            0,
+            1,
             0,
             0,
             0,
@@ -1117,9 +1104,22 @@
         },
         {
           "week": "2026-11-29T00:00:00+00:00",
-          "total": 0,
+          "total": 1,
           "days": [
             0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "week": "2026-12-06T00:00:00+00:00",
+          "total": 1,
+          "days": [
+            1,
             0,
             0,
             0,
@@ -1131,7 +1131,7 @@
       ]
     },
     "statistics": {
-      "size": 129271,
+      "size": 130512,
       "stars": 13,
       "forks": 66,
       "open_issues": 3,

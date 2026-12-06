@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796448789.742268,
+  "timestamp": 1796533965.3194098,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -165,7 +165,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 612,
+        "contributions": 614,
         "url": "https://github.com/luc-github"
       },
       {
@@ -251,6 +251,18 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "12a4ae2",
+          "message": "Update Documents with clarifications",
+          "author": "Luc",
+          "date": "2026-12-05T15:17:00+00:00"
+        },
+        {
+          "sha": "744010b",
+          "message": "Update shared_sd_mechanism_V2.0.md",
+          "author": "Luc",
+          "date": "2026-12-05T14:43:10+00:00"
+        },
         {
           "sha": "33e0ab2",
           "message": "Update README for ESP3D versioning and links\n\nSigned-off-by: Luc <8822552+luc-github@users.noreply.github.com>",
@@ -562,34 +574,9 @@
           "message": "Remove unnecessary log debug",
           "author": "Luc",
           "date": "2026-02-22T06:51:41+00:00"
-        },
-        {
-          "sha": "27f9a78",
-          "message": "Update ESP420.cpp\n\nAdd how many bits used for SDIO",
-          "author": "Luc",
-          "date": "2026-02-22T04:26:14+00:00"
-        },
-        {
-          "sha": "a9b80de",
-          "message": "Rename ESP3D_DEBUG_LEVEL to ESP3D_LOG_LEVEL  for consistency",
-          "author": "Luc",
-          "date": "2026-02-22T03:56:20+00:00"
         }
       ],
       "commit_activity": [
-        {
-          "week": "2025-12-07T00:00:00+00:00",
-          "total": 0,
-          "days": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
         {
           "week": "2025-12-14T00:00:00+00:00",
           "total": 7,
@@ -1242,7 +1229,7 @@
         },
         {
           "week": "2026-11-29T00:00:00+00:00",
-          "total": 12,
+          "total": 14,
           "days": [
             0,
             6,
@@ -1250,15 +1237,28 @@
             0,
             0,
             5,
+            2
+          ]
+        },
+        {
+          "week": "2026-12-06T00:00:00+00:00",
+          "total": 0,
+          "days": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
             0
           ]
         }
       ]
     },
     "statistics": {
-      "size": 141880,
+      "size": 141907,
       "stars": 2014,
-      "forks": 503,
+      "forks": 504,
       "open_issues": 7,
       "watchers": 2014,
       "default_branch": "3.X",
