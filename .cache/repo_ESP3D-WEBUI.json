@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796621877.513394,
+  "timestamp": 1796721547.7873445,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -7,7 +7,7 @@
     "url": "https://github.com/luc-github/ESP3D-WEBUI",
     "language": "JavaScript",
     "created_at": "2017-05-19T07:02:14+00:00",
-    "updated_at": "2026-12-04T18:25:05+00:00",
+    "updated_at": "2026-12-07T13:23:18+00:00",
     "branches": [
       {
         "name": "3.0",
@@ -261,7 +261,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 372,
+        "contributions": 377,
         "url": "https://github.com/luc-github"
       },
       {
@@ -332,6 +332,36 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "477e088",
+          "message": "Update BUNDLE_SIZES.md",
+          "author": "Luc",
+          "date": "2026-12-07T09:59:35+00:00"
+        },
+        {
+          "sha": "1728b39",
+          "message": "remove files with wrong case for grblHAL",
+          "author": "Luc",
+          "date": "2026-12-07T09:53:42+00:00"
+        },
+        {
+          "sha": "769dad0",
+          "message": "Add missing translation",
+          "author": "Luc",
+          "date": "2026-12-07T07:47:38+00:00"
+        },
+        {
+          "sha": "881e312",
+          "message": "Fix wrong initialisations for some axis\n\nUpdate translations\nUpdate CI workflow\nFix some typos\nFix some consistency issues in extensions code\nBump version properly\nBuild packages",
+          "author": "Luc",
+          "date": "2026-12-06T07:11:43+00:00"
+        },
+        {
+          "sha": "8510b40",
+          "message": "Update Documentations",
+          "author": "Luc",
+          "date": "2026-12-06T06:59:05+00:00"
+        },
         {
           "sha": "694e3fb",
           "message": "grblHAL MPG mode, rotary axes units, docs layout and dev server axes\n\nUI lock and grblHAL MPG mode\n- Explain UI locks: the connection screen shows \"Processing\" with a\n  Cancel button while a blocking query runs (setUiBusy, all targets)\n- grblHAL: parse |MPG, send 0x87 at connection, MPG badge with its own\n  tooltip, toast on change; error toast for every command sent while\n  the pendant has control (main stream input is dropped, realtime too)\n- Blocking queries fail at once while MPG:1; re-read $13 and $G at MPG:0\n- Tool change panel reads $341 from the stream, again at MPG:0\n- Fix \"processing\" shown on every complete report: |SD:<n> is the card\n  mount state, only |SD:<pct>,<file> is a running job\n- Translations CN133-CN136\n\nCNC units and rotary axes\n- $G at connection (GRBL, grblHAL)\n- grblHAL: axis letters from [AXS:] ($I+), rotary axes from $376 bits,\n  $701 bit 1 handled; every axis after Z rotary until $376 is known\n- Rotary jog in G21 (G20 with $701 bit 1 in modal G20), degrees shown\n- Probe: restore the distance mode and unit of [GC:] at launch, sent\n  again when leaving a probe alarm; dropped on reset\n- grblHAL reset detected for \"GrblHAL ...\" and \"Grbl ...\" welcome lines\n- Fix eventsList: callbacks were stored as JSON copies and never called\n\nJog and status panels\n- Positions shown: WPos and MPos / WPos only / MPos only (setting\n  jogpositions in Interface/Jog, session choice in the panel menu),\n  translations CN137-CN140\n- More right padding on the status panel lists\n\nDocs\n- docs/ organized in api, features, architecture, guides, releases,\n  roadmap, ongoing_reflection, archives; docs/README.md index\n- realtimecmd: GRBL ? ~ !, how realtime commands are sent, MPG mode\n- discussions-consensus/: notes exchanged with ESP3D, ESP3D-X and the\n  grblHAL docker bench\n\nDev server\n- axes=3..6 for the CNC mocks (status, jog, $#, probe, Axisletters,\n  [AXS:]), rotary=all|none|letters for the grblHAL $376 answer, $701\n- npm run menu: number of axes and rotary axes questions",
@@ -625,36 +655,6 @@
           "message": "Update for grblHAL to allow to use flash as gcode source",
           "author": "Luc",
           "date": "2025-02-26T08:02:58+00:00"
-        },
-        {
-          "sha": "e7b9c7c",
-          "message": "Fix $337 setting validation in $$",
-          "author": "Luc",
-          "date": "2025-02-09T08:45:55+00:00"
-        },
-        {
-          "sha": "5cf34ef",
-          "message": "Add missing texts for error, alarm and settings for grblHAL/grbl",
-          "author": "Luc",
-          "date": "2025-02-09T07:51:25+00:00"
-        },
-        {
-          "sha": "5439ca8",
-          "message": "smaller logo",
-          "author": "Luc",
-          "date": "2025-01-26T02:37:29+00:00"
-        },
-        {
-          "sha": "333b6fc",
-          "message": "Add MPG-ENABLE-TOGGLE (0x8b )real time command  to grblHAL",
-          "author": "Luc",
-          "date": "2025-01-20T12:35:47+00:00"
-        },
-        {
-          "sha": "de47622",
-          "message": "Do not show delete sd command in setting if MKS protocol",
-          "author": "Luc",
-          "date": "2025-01-19T00:41:57+00:00"
         }
       ],
       "commit_activity": [
@@ -1323,10 +1323,10 @@
         },
         {
           "week": "2026-12-06T00:00:00+00:00",
-          "total": 0,
+          "total": 5,
           "days": [
-            0,
-            0,
+            2,
+            3,
             0,
             0,
             0,
@@ -1337,19 +1337,19 @@
       ]
     },
     "statistics": {
-      "size": 151247,
-      "stars": 905,
-      "forks": 359,
+      "size": 153784,
+      "stars": 906,
+      "forks": 360,
       "open_issues": 13,
-      "watchers": 905,
+      "watchers": 906,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
     },
     "version_info": {
-      "version": "3.1.0",
+      "version": "3.2.0",
       "devt": "3.2.0",
-      "display": "v3.1.0 / dev:3.2.0",
-      "status": "both"
+      "display": "v3.2.0",
+      "status": "production"
     }
   }
 }

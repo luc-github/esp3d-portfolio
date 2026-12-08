@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796621854.7926776,
+  "timestamp": 1796721524.7508068,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -7,7 +7,7 @@
     "url": "https://github.com/luc-github/ESP3D",
     "language": "C",
     "created_at": "2015-04-16T13:47:44+00:00",
-    "updated_at": "2026-12-04T18:25:10+00:00",
+    "updated_at": "2026-12-07T05:47:20+00:00",
     "branches": [
       {
         "name": "3.0",
@@ -165,7 +165,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 614,
+        "contributions": 621,
         "url": "https://github.com/luc-github"
       },
       {
@@ -251,6 +251,48 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "ea64e75",
+          "message": "Update variant list and build command to have better coverage",
+          "author": "Luc",
+          "date": "2026-12-08T05:06:40+00:00"
+        },
+        {
+          "sha": "8b793bf",
+          "message": "Fix regression issue with SENSOR_CONVERTER",
+          "author": "Luc",
+          "date": "2026-12-08T05:05:52+00:00"
+        },
+        {
+          "sha": "875452f",
+          "message": "Update esp3d_commands.cpp\n\nAllows with and without space between echo: and [ESP",
+          "author": "Luc",
+          "date": "2026-12-07T14:22:42+00:00"
+        },
+        {
+          "sha": "15f4322",
+          "message": "Fix echo not properly handled : regression issue",
+          "author": "Luc",
+          "date": "2026-12-07T12:55:24+00:00"
+        },
+        {
+          "sha": "0ba17a1",
+          "message": "Restore all-contributors list (29 contributors)\n\n.all-contributorsrc was deleted by the 3.0 code base commit, so the bot\nrestarted from an empty file: badge at 3 and a second README section.\nRebuild it from the last full version (9cbd92a3) plus the 4 contributors\nadded by hand and the 3 added since, merge the README sections, badge 29.",
+          "author": "Luc",
+          "date": "2026-12-07T07:45:02+00:00"
+        },
+        {
+          "sha": "aca0590",
+          "message": "Add support for grblHAL\n\nUpdate reference documentation name",
+          "author": "Luc",
+          "date": "2026-12-06T07:14:49+00:00"
+        },
+        {
+          "sha": "d1fedaa",
+          "message": "Rename files keeping only majopr version\n\nUpdate files paths in documentation\nFix some typos",
+          "author": "Luc",
+          "date": "2026-12-06T06:56:00+00:00"
+        },
         {
           "sha": "12a4ae2",
           "message": "Update Documents with clarifications",
@@ -532,48 +574,6 @@
           "message": "Disable idf log errors",
           "author": "Luc",
           "date": "2026-03-18T02:23:16+00:00"
-        },
-        {
-          "sha": "c75c8d0",
-          "message": "Rename license file name due to github API rules",
-          "author": "Luc",
-          "date": "2026-03-10T13:43:03+00:00"
-        },
-        {
-          "sha": "e74ac77",
-          "message": "Fix compilation on ESP8266",
-          "author": "Luc",
-          "date": "2026-02-22T11:36:15+00:00"
-        },
-        {
-          "sha": "ec00a9b",
-          "message": "Update sdio_esp32.cpp\n\n- Smarter SDMMC_FORCE_BEGIN with cooldown + proper delay(80) for 4bits\n- Added applySDPins() helper for multi-chip support",
-          "author": "Luc",
-          "date": "2026-02-22T10:43:44+00:00"
-        },
-        {
-          "sha": "8c044d1",
-          "message": "Fix Disabled Interface do not show Mac address on ESP32",
-          "author": "Luc",
-          "date": "2026-02-22T09:02:11+00:00"
-        },
-        {
-          "sha": "12f97eb",
-          "message": "Remove idf  error log generating noise on serial output",
-          "author": "Luc",
-          "date": "2026-02-22T08:14:28+00:00"
-        },
-        {
-          "sha": "f25f2fa",
-          "message": "Update ESP220.cpp\n\nDisplay Pins used for SDIO if defined",
-          "author": "Luc",
-          "date": "2026-02-22T08:13:44+00:00"
-        },
-        {
-          "sha": "2b14910",
-          "message": "Remove unnecessary log debug",
-          "author": "Luc",
-          "date": "2026-02-22T06:51:41+00:00"
         }
       ],
       "commit_activity": [
@@ -1242,11 +1242,11 @@
         },
         {
           "week": "2026-12-06T00:00:00+00:00",
-          "total": 0,
+          "total": 7,
           "days": [
-            0,
-            0,
-            0,
+            2,
+            3,
+            2,
             0,
             0,
             0,
@@ -1256,11 +1256,11 @@
       ]
     },
     "statistics": {
-      "size": 141907,
-      "stars": 2014,
+      "size": 141988,
+      "stars": 2015,
       "forks": 504,
       "open_issues": 7,
-      "watchers": 2014,
+      "watchers": 2015,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
     },
