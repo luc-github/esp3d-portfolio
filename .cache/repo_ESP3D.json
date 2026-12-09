@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796721524.7508068,
+  "timestamp": 1796806596.6366339,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -165,7 +165,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 621,
+        "contributions": 625,
         "url": "https://github.com/luc-github"
       },
       {
@@ -251,6 +251,30 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "5da7029",
+          "message": "Update esp3d_sanity.h",
+          "author": "Luc",
+          "date": "2026-12-08T09:20:38+00:00"
+        },
+        {
+          "sha": "39d46dc",
+          "message": "Fix ethernet pins",
+          "author": "Luc",
+          "date": "2026-12-08T09:20:33+00:00"
+        },
+        {
+          "sha": "1bfa65c",
+          "message": "Update ethconfig.cpp",
+          "author": "Luc",
+          "date": "2026-12-08T09:19:55+00:00"
+        },
+        {
+          "sha": "baa64ee",
+          "message": "Fix MKS protocol compilation + telnet",
+          "author": "Luc",
+          "date": "2026-12-08T09:19:19+00:00"
+        },
         {
           "sha": "ea64e75",
           "message": "Update variant list and build command to have better coverage",
@@ -550,30 +574,6 @@
           "message": "Fix compilation on eth if no wifi due to typo thanks @Binch3000",
           "author": "Luc",
           "date": "2026-03-19T00:39:34+00:00"
-        },
-        {
-          "sha": "83baa7d",
-          "message": "Update info.json",
-          "author": "Luc",
-          "date": "2026-03-18T04:07:46+00:00"
-        },
-        {
-          "sha": "7cbfca7",
-          "message": "Fix W55000 Comnpilation",
-          "author": "Luc",
-          "date": "2026-03-18T02:42:41+00:00"
-        },
-        {
-          "sha": "aba6ecb",
-          "message": "Update platformio.ini\n\nFix platformio warning for colorize",
-          "author": "Luc",
-          "date": "2026-03-18T02:23:51+00:00"
-        },
-        {
-          "sha": "72843a6",
-          "message": "Disable idf log errors",
-          "author": "Luc",
-          "date": "2026-03-18T02:23:16+00:00"
         }
       ],
       "commit_activity": [
@@ -1242,11 +1242,11 @@
         },
         {
           "week": "2026-12-06T00:00:00+00:00",
-          "total": 7,
+          "total": 11,
           "days": [
             2,
             3,
-            2,
+            6,
             0,
             0,
             0,
@@ -1256,9 +1256,9 @@
       ]
     },
     "statistics": {
-      "size": 141988,
+      "size": 142004,
       "stars": 2015,
-      "forks": 504,
+      "forks": 505,
       "open_issues": 7,
       "watchers": 2015,
       "default_branch": "3.X",

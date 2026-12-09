@@ -41,8 +41,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 35,
-              "days_since_update": 35,
+              "age_days": 36,
+              "days_since_update": 36,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -76,8 +76,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 38,
-              "days_since_update": 38,
+              "age_days": 39,
+              "days_since_update": 39,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -104,8 +104,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1384,
-              "days_since_update": 248,
+              "age_days": 1385,
+              "days_since_update": 249,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -132,8 +132,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 3068,
-              "days_since_update": 306,
+              "age_days": 3069,
+              "days_since_update": 307,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -161,8 +161,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1594,
-              "days_since_update": 622,
+              "age_days": 1595,
+              "days_since_update": 623,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -190,8 +190,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2143,
-              "days_since_update": 770,
+              "age_days": 2144,
+              "days_since_update": 771,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -218,8 +218,8 @@
               ],
               "priority": "normal",
               "assignee": "luc-github",
-              "age_days": 2135,
-              "days_since_update": 1007,
+              "age_days": 2136,
+              "days_since_update": 1008,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -260,7 +260,7 @@
       "contributors": [
         {
           "login": "luc-github",
-          "contributions": 621,
+          "contributions": 625,
           "url": "https://github.com/luc-github"
         },
         {
@@ -346,6 +346,30 @@
       ],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "5da7029",
+            "message": "Update esp3d_sanity.h",
+            "author": "Luc",
+            "date": "2026-12-08T09:20:38+00:00"
+          },
+          {
+            "sha": "39d46dc",
+            "message": "Fix ethernet pins",
+            "author": "Luc",
+            "date": "2026-12-08T09:20:33+00:00"
+          },
+          {
+            "sha": "1bfa65c",
+            "message": "Update ethconfig.cpp",
+            "author": "Luc",
+            "date": "2026-12-08T09:19:55+00:00"
+          },
+          {
+            "sha": "baa64ee",
+            "message": "Fix MKS protocol compilation + telnet",
+            "author": "Luc",
+            "date": "2026-12-08T09:19:19+00:00"
+          },
           {
             "sha": "ea64e75",
             "message": "Update variant list and build command to have better coverage",
@@ -645,30 +669,6 @@
             "message": "Fix compilation on eth if no wifi due to typo thanks @Binch3000",
             "author": "Luc",
             "date": "2026-03-19T00:39:34+00:00"
-          },
-          {
-            "sha": "83baa7d",
-            "message": "Update info.json",
-            "author": "Luc",
-            "date": "2026-03-18T04:07:46+00:00"
-          },
-          {
-            "sha": "7cbfca7",
-            "message": "Fix W55000 Comnpilation",
-            "author": "Luc",
-            "date": "2026-03-18T02:42:41+00:00"
-          },
-          {
-            "sha": "aba6ecb",
-            "message": "Update platformio.ini\n\nFix platformio warning for colorize",
-            "author": "Luc",
-            "date": "2026-03-18T02:23:51+00:00"
-          },
-          {
-            "sha": "72843a6",
-            "message": "Disable idf log errors",
-            "author": "Luc",
-            "date": "2026-03-18T02:23:16+00:00"
           }
         ],
         "commit_activity": [
@@ -1337,11 +1337,11 @@
           },
           {
             "week": "2026-12-06T00:00:00+00:00",
-            "total": 7,
+            "total": 11,
             "days": [
               2,
               3,
-              2,
+              6,
               0,
               0,
               0,
@@ -1351,9 +1351,9 @@
         ]
       },
       "statistics": {
-        "size": 141988,
+        "size": 142004,
         "stars": 2015,
-        "forks": 504,
+        "forks": 505,
         "open_issues": 7,
         "watchers": 2015,
         "default_branch": "3.X",
@@ -1409,8 +1409,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 247,
-              "days_since_update": 247,
+              "age_days": 248,
+              "days_since_update": 248,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1474,8 +1474,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 44,
-              "days_since_update": 44,
+              "age_days": 45,
+              "days_since_update": 45,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1506,8 +1506,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 45,
-              "days_since_update": 45,
+              "age_days": 46,
+              "days_since_update": 46,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1534,8 +1534,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 247,
-              "days_since_update": 247,
+              "age_days": 248,
+              "days_since_update": 248,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1564,8 +1564,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 626,
-              "days_since_update": 626,
+              "age_days": 627,
+              "days_since_update": 627,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1592,8 +1592,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1771,
-              "days_since_update": 717,
+              "age_days": 1772,
+              "days_since_update": 718,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2735,8 +2735,8 @@
               "labels": [],
               "priority": "normal",
               "assignee": null,
-              "age_days": 9,
-              "days_since_update": 8,
+              "age_days": 10,
+              "days_since_update": 9,
               "is_stale": false,
               "is_recent": false,
               "activity_status": "inactive",
@@ -2759,8 +2759,8 @@
               "labels": [],
               "priority": "normal",
               "assignee": null,
-              "age_days": 10,
-              "days_since_update": 9,
+              "age_days": 11,
+              "days_since_update": 10,
               "is_stale": false,
               "is_recent": false,
               "activity_status": "inactive",
@@ -2787,8 +2787,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 31,
-              "days_since_update": 31,
+              "age_days": 32,
+              "days_since_update": 32,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2815,8 +2815,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 31,
-              "days_since_update": 31,
+              "age_days": 32,
+              "days_since_update": 32,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2843,8 +2843,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 273,
-              "days_since_update": 254,
+              "age_days": 274,
+              "days_since_update": 255,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2875,8 +2875,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 918,
-              "days_since_update": 328,
+              "age_days": 919,
+              "days_since_update": 329,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2901,8 +2901,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 463,
-              "days_since_update": 463,
+              "age_days": 464,
+              "days_since_update": 464,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2930,8 +2930,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1668,
-              "days_since_update": 743,
+              "age_days": 1669,
+              "days_since_update": 744,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2960,8 +2960,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2249,
-              "days_since_update": 786,
+              "age_days": 2250,
+              "days_since_update": 787,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2989,8 +2989,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2329,
-              "days_since_update": 786,
+              "age_days": 2330,
+              "days_since_update": 787,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3017,8 +3017,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1542,
-              "days_since_update": 786,
+              "age_days": 1543,
+              "days_since_update": 787,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3045,8 +3045,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2529,
-              "days_since_update": 1575,
+              "age_days": 2530,
+              "days_since_update": 1576,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3075,8 +3075,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1673,
-              "days_since_update": 1646,
+              "age_days": 1674,
+              "days_since_update": 1647,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -4251,8 +4251,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 344,
-              "days_since_update": 28,
+              "age_days": 345,
+              "days_since_update": 29,
               "is_stale": false,
               "is_recent": false,
               "activity_status": "inactive",
@@ -4277,8 +4277,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 786,
-              "days_since_update": 786,
+              "age_days": 787,
+              "days_since_update": 787,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -4305,8 +4305,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 846,
-              "days_since_update": 846,
+              "age_days": 847,
+              "days_since_update": 847,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -4331,8 +4331,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 961,
-              "days_since_update": 847,
+              "age_days": 962,
+              "days_since_update": 848,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9629,8 +9629,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 650,
-              "days_since_update": 650,
+              "age_days": 651,
+              "days_since_update": 651,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9655,8 +9655,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1379,
-              "days_since_update": 1379,
+              "age_days": 1380,
+              "days_since_update": 1380,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9681,8 +9681,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1379,
-              "days_since_update": 1379,
+              "age_days": 1380,
+              "days_since_update": 1380,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9720,7 +9720,7 @@
       "contributors": [
         {
           "login": "luc-github",
-          "contributions": 246,
+          "contributions": 247,
           "url": "https://github.com/luc-github"
         },
         {
@@ -9771,6 +9771,12 @@
       ],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "a332509",
+            "message": "Update inter_project_rules.md",
+            "author": "Luc",
+            "date": "2026-12-08T11:09:27+00:00"
+          },
           {
             "sha": "b47e6bc",
             "message": "Update for SD\n\nAdd missing parameters 's commands\nAdd what is realtime command",
@@ -10088,12 +10094,6 @@
             "message": "host code for forum.html",
             "author": "Luc",
             "date": "2025-01-04T12:15:43+00:00"
-          },
-          {
-            "sha": "2ec1268",
-            "message": "Fix typo",
-            "author": "Luc",
-            "date": "2025-01-04T11:20:31+00:00"
           }
         ],
         "commit_activity": [
@@ -10762,11 +10762,11 @@
           },
           {
             "week": "2026-12-06T00:00:00+00:00",
-            "total": 7,
+            "total": 8,
             "days": [
               2,
               5,
-              0,
+              1,
               0,
               0,
               0,
@@ -10776,7 +10776,7 @@
         ]
       },
       "statistics": {
-        "size": 130662,
+        "size": 130663,
         "stars": 13,
         "forks": 66,
         "open_issues": 3,
@@ -11854,8 +11854,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 320,
-              "days_since_update": 288,
+              "age_days": 321,
+              "days_since_update": 289,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11880,8 +11880,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 560,
-              "days_since_update": 560,
+              "age_days": 561,
+              "days_since_update": 561,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11906,8 +11906,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1302,
-              "days_since_update": 1302,
+              "age_days": 1303,
+              "days_since_update": 1303,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11933,8 +11933,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2498,
-              "days_since_update": 2481,
+              "age_days": 2499,
+              "days_since_update": 2482,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -13058,8 +13058,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1302,
-              "days_since_update": 1302,
+              "age_days": 1303,
+              "days_since_update": 1303,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -16590,10 +16590,10 @@
           "label": "Default",
           "is_production": true,
           "last_commit": {
-            "sha": "af32485",
+            "sha": "6c93817",
             "message": "Private commit",
             "author": "Private",
-            "date": "2026-12-08T02:23:03+00:00"
+            "date": "2026-12-08T15:00:26+00:00"
           },
           "protected": false,
           "issues": []
@@ -16602,6 +16602,12 @@
       "contributors": [],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "6c93817",
+            "message": "Private commit",
+            "author": "Private",
+            "date": "2026-12-08T15:00:26+00:00"
+          },
           {
             "sha": "af32485",
             "message": "Private commit",
@@ -16919,20 +16925,14 @@
             "message": "Private commit",
             "author": "Private",
             "date": "2026-08-10T09:05:03+00:00"
-          },
-          {
-            "sha": "16506fe",
-            "message": "Private commit",
-            "author": "Private",
-            "date": "2026-08-07T15:19:31+00:00"
           }
         ],
         "commit_activity": [],
         "last_commit": {
-          "sha": "af32485",
+          "sha": "6c93817",
           "message": "Private commit",
           "author": "Private",
-          "date": "2026-12-08T02:23:03+00:00"
+          "date": "2026-12-08T15:00:26+00:00"
         }
       },
       "statistics": {},
@@ -16942,8 +16942,8 @@
   "rate_limit": {
     "core": {
       "limit": 5000,
-      "remaining": 4765,
-      "reset": "2026-12-08T09:41:30+00:00"
+      "remaining": 4798,
+      "reset": "2026-12-09T09:53:49+00:00"
     }
   },
   "stats": {
@@ -16958,9 +16958,9 @@
         "MDX": 1,
         "Python": 1
       },
-      "total_size": 829676,
+      "total_size": 829693,
       "total_stars": 3219,
-      "total_forks": 1034,
+      "total_forks": 1035,
       "branches": {
         "production": 12,
         "development": 4,
@@ -16972,7 +16972,7 @@
       "open_count": 38,
       "closed_count": 0,
       "close_rate": 0.0,
-      "avg_age_days": 1038.0644780052753,
+      "avg_age_days": 1039.0491429405417,
       "avg_resolution_time": 0,
       "priority_distribution": {
         "normal": 38
@@ -16984,11 +16984,11 @@
       }
     },
     "activity": {
-      "total_commits": 38,
+      "total_commits": 43,
       "commit_frequency": {
-        "daily": 0.6456043956043954,
-        "weekly": 4.519230769230767,
-        "monthly": 18.07692307692307
+        "daily": 0.6593406593406592,
+        "weekly": 4.615384615384614,
+        "monthly": 18.461538461538456
       },
       "active_contributors": {
         "last_week": 1,
@@ -17032,13 +17032,13 @@
           5,
           11,
           8,
-          2,
+          6,
           7,
-          9,
+          10,
           5,
           6,
           2,
-          0,
+          1,
           1,
           1,
           0,
@@ -17051,9 +17051,9 @@
         [
           2,
           8,
-          9,
+          6,
           3,
-          3,
+          2,
           4,
           6,
           6,
@@ -17116,7 +17116,7 @@
           6,
           5,
           0,
-          2,
+          1,
           0,
           0,
           0,
@@ -17138,7 +17138,7 @@
           10,
           3,
           0,
-          6,
+          5,
           4,
           3,
           3,
@@ -17488,55 +17488,13 @@
         },
         {
           "date": "2026-12-06",
-          "count": 19
+          "count": 24
         }
       ]
     }
   },
   "activity_ranking": {
     "daily": [
-      {
-        "name": "Private Project #1",
-        "type": "private",
-        "description": "",
-        "url": "",
-        "is_private": true,
-        "score": {
-          "commits": 6,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 1,
-          "total": 18
-        },
-        "details": {
-          "commits": 6,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 6.0,
-          "issues_per_day": 0.0
-        }
-      },
-      {
-        "name": "esp3d.io",
-        "type": "main",
-        "description": "Documentation of ESP3D Ecosystem",
-        "url": "https://github.com/luc-github/esp3d.io",
-        "is_private": false,
-        "score": {
-          "commits": 5,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 1,
-          "total": 15
-        },
-        "details": {
-          "commits": 5,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 5.0,
-          "issues_per_day": 0.0
-        }
-      },
       {
         "name": "ESP3D",
         "type": "main",
@@ -17559,23 +17517,44 @@
         }
       },
       {
-        "name": "ESP3D-WEBUI",
+        "name": "esp3d.io",
         "type": "main",
-        "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
-        "url": "https://github.com/luc-github/ESP3D-WEBUI",
+        "description": "Documentation of ESP3D Ecosystem",
+        "url": "https://github.com/luc-github/esp3d.io",
         "is_private": false,
         "score": {
-          "commits": 2,
+          "commits": 1,
           "issues": 0,
           "comments": 0,
           "period_days": 1,
-          "total": 6
+          "total": 3
         },
         "details": {
-          "commits": 2,
+          "commits": 1,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 2.0,
+          "commits_per_day": 1.0,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "Private Project #1",
+        "type": "private",
+        "description": "",
+        "url": "",
+        "is_private": true,
+        "score": {
+          "commits": 1,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 1,
+          "total": 3
+        },
+        "details": {
+          "commits": 1,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 1.0,
           "issues_per_day": 0.0
         }
       },
@@ -17584,6 +17563,27 @@
         "type": "main",
         "description": "ESP3D library for Marlin and ESP32 boards",
         "url": "https://github.com/luc-github/ESP3DLib",
+        "is_private": false,
+        "score": {
+          "commits": 0,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 1,
+          "total": 0
+        },
+        "details": {
+          "commits": 0,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 0.0,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "ESP3D-WEBUI",
+        "type": "main",
+        "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
+        "url": "https://github.com/luc-github/ESP3D-WEBUI",
         "is_private": false,
         "score": {
           "commits": 0,
@@ -17798,17 +17798,17 @@
         "url": "https://github.com/luc-github/ESP3D",
         "is_private": false,
         "score": {
-          "commits": 14,
+          "commits": 18,
           "issues": 0,
           "comments": 0,
           "period_days": 7,
-          "total": 42
+          "total": 54
         },
         "details": {
-          "commits": 14,
+          "commits": 18,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 2.0,
+          "commits_per_day": 2.5714285714285716,
           "issues_per_day": 0.0
         }
       },
@@ -17818,6 +17818,27 @@
         "description": "",
         "url": "",
         "is_private": true,
+        "score": {
+          "commits": 10,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 7,
+          "total": 30
+        },
+        "details": {
+          "commits": 10,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 1.4285714285714286,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "esp3d.io",
+        "type": "main",
+        "description": "Documentation of ESP3D Ecosystem",
+        "url": "https://github.com/luc-github/esp3d.io",
+        "is_private": false,
         "score": {
           "commits": 9,
           "issues": 0,
@@ -17834,44 +17855,23 @@
         }
       },
       {
-        "name": "esp3d.io",
-        "type": "main",
-        "description": "Documentation of ESP3D Ecosystem",
-        "url": "https://github.com/luc-github/esp3d.io",
-        "is_private": false,
-        "score": {
-          "commits": 8,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 7,
-          "total": 24
-        },
-        "details": {
-          "commits": 8,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 1.1428571428571428,
-          "issues_per_day": 0.0
-        }
-      },
-      {
         "name": "ESP3D-WEBUI",
         "type": "main",
         "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
         "url": "https://github.com/luc-github/ESP3D-WEBUI",
         "is_private": false,
         "score": {
-          "commits": 7,
+          "commits": 6,
           "issues": 0,
           "comments": 0,
           "period_days": 7,
-          "total": 21
+          "total": 18
         },
         "details": {
-          "commits": 7,
+          "commits": 6,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 1.0,
+          "commits_per_day": 0.8571428571428571,
           "issues_per_day": 0.0
         }
       },
@@ -18094,17 +18094,17 @@
         "url": "https://github.com/luc-github/ESP3D",
         "is_private": false,
         "score": {
-          "commits": 22,
+          "commits": 26,
           "issues": 0,
           "comments": 0,
           "period_days": 30,
-          "total": 66
+          "total": 78
         },
         "details": {
-          "commits": 22,
+          "commits": 26,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 0.7333333333333333,
+          "commits_per_day": 0.8666666666666667,
           "issues_per_day": 0.0
         }
       },
@@ -18474,17 +18474,17 @@
         "url": "https://github.com/luc-github/esp3d.io",
         "is_private": false,
         "score": {
-          "commits": 41,
+          "commits": 42,
           "issues": 0,
           "comments": 0,
           "period_days": 365,
-          "total": 123
+          "total": 126
         },
         "details": {
-          "commits": 41,
+          "commits": 42,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 0.11232876712328767,
+          "commits_per_day": 0.11506849315068493,
           "issues_per_day": 0.0
         }
       },
