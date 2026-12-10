@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796806657.9786327,
+  "timestamp": 1796905586.567731,
   "data": {
     "name": "esp3d.io",
     "type": "main",
@@ -75,7 +75,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 247,
+        "contributions": 248,
         "url": "https://github.com/luc-github"
       },
       {
@@ -126,6 +126,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "d6452b7",
+          "message": "Update compilation.mdx\n\nUpdate node/npm version",
+          "author": "Luc",
+          "date": "2026-12-10T11:33:13+00:00"
+        },
         {
           "sha": "a332509",
           "message": "Update inter_project_rules.md",
@@ -443,12 +449,6 @@
           "message": "Add Lua script sample code",
           "author": "Luc",
           "date": "2025-01-17T00:17:38+00:00"
-        },
-        {
-          "sha": "b73f60f",
-          "message": "host code for forum.html",
-          "author": "Luc",
-          "date": "2025-01-04T12:15:43+00:00"
         }
       ],
       "commit_activity": [
@@ -1117,13 +1117,13 @@
         },
         {
           "week": "2026-12-06T00:00:00+00:00",
-          "total": 8,
+          "total": 9,
           "days": [
             2,
             5,
             1,
             0,
-            0,
+            1,
             0,
             0
           ]

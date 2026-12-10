@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796806620.4181361,
+  "timestamp": 1796905546.3382123,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -261,7 +261,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 377,
+        "contributions": 378,
         "url": "https://github.com/luc-github"
       },
       {
@@ -332,6 +332,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "febca3b",
+          "message": "Update node/npm version",
+          "author": "Luc",
+          "date": "2026-12-10T11:32:06+00:00"
+        },
         {
           "sha": "477e088",
           "message": "Update BUNDLE_SIZES.md",
@@ -649,12 +655,6 @@
           "message": "Update info.json",
           "author": "Luc",
           "date": "2025-03-12T07:04:07+00:00"
-        },
-        {
-          "sha": "c841a90",
-          "message": "Update for grblHAL to allow to use flash as gcode source",
-          "author": "Luc",
-          "date": "2025-02-26T08:02:58+00:00"
         }
       ],
       "commit_activity": [
@@ -1323,13 +1323,13 @@
         },
         {
           "week": "2026-12-06T00:00:00+00:00",
-          "total": 5,
+          "total": 6,
           "days": [
             2,
             3,
             0,
             0,
-            0,
+            1,
             0,
             0
           ]

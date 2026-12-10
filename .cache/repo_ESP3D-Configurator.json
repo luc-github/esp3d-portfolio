@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796806649.4375558,
+  "timestamp": 1796905576.0233767,
   "data": {
     "name": "ESP3D-Configurator",
     "type": "main",
@@ -14,10 +14,10 @@
         "label": "Production",
         "is_production": true,
         "last_commit": {
-          "sha": "70948b0",
-          "message": "Fix typos change in latest code",
+          "sha": "d34a623",
+          "message": "Update node/npm version\n\nSync with latest esp3d code",
           "author": "Luc",
-          "date": "2026-07-03T12:07:40+00:00"
+          "date": "2026-12-10T11:32:53+00:00"
         },
         "protected": false,
         "issues": []
@@ -26,7 +26,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 112,
+        "contributions": 113,
         "url": "https://github.com/luc-github"
       },
       {
@@ -42,6 +42,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "d34a623",
+          "message": "Update node/npm version\n\nSync with latest esp3d code",
+          "author": "Luc",
+          "date": "2026-12-10T11:32:53+00:00"
+        },
         {
           "sha": "70948b0",
           "message": "Fix typos change in latest code",
@@ -359,12 +365,6 @@
           "message": "Fix typo - thanks  to  Inspecteur Spie for raising it",
           "author": "Luc",
           "date": "2022-07-17T19:56:03+00:00"
-        },
-        {
-          "sha": "9c3f2d8",
-          "message": "Fix warning due to missing browserlist entry on package.json\n\nUpdate platformio.ini monitor echo flags according latest documentation : https://docs.platformio.org/en/latest/projectconf/section_env_monitor.html#monitor-echo as monitor_flags is not more supported",
-          "author": "Luc",
-          "date": "2022-07-17T07:57:26+00:00"
         }
       ],
       "commit_activity": [
@@ -1033,13 +1033,13 @@
         },
         {
           "week": "2026-12-06T00:00:00+00:00",
-          "total": 0,
+          "total": 1,
           "days": [
             0,
             0,
             0,
             0,
-            0,
+            1,
             0,
             0
           ]
@@ -1056,9 +1056,9 @@
       "license": "GNU General Public License v3.0"
     },
     "version_info": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "devt": null,
-      "display": "v1.1.0",
+      "display": "v1.2.0",
       "status": "production"
     }
   }
