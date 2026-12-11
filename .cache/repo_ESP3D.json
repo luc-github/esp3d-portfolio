@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796905522.962029,
+  "timestamp": 1796994338.9873543,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -7,7 +7,7 @@
     "url": "https://github.com/luc-github/ESP3D",
     "language": "C",
     "created_at": "2015-04-16T13:47:44+00:00",
-    "updated_at": "2026-12-07T05:47:20+00:00",
+    "updated_at": "2026-12-10T19:40:31+00:00",
     "branches": [
       {
         "name": "3.0",
@@ -21,6 +21,20 @@
         },
         "protected": false,
         "issues": [
+          {
+            "number": 1157,
+            "title": "Keep GRBL stream alive during long moves in gcode host",
+            "body": "## Problem\nWhen streaming a file to GRBL/grblHAL through the gcode host, GRBL holds back the `ok` until its planner buffer has room. On long, slow moves that can take longer than `ESP_HOST_TIMEOUT`, so the stream aborts with a timeout error even though the machine is running normally.\n\n## Fix\nWhile in `HOST_WAIT4_ACK` on GRBL/grblHAL:\n- send a realtime `?` status request once per second (works even with no web client polling)\n- if the status report shows the machine is busy (`<Run`, `<Hold`, `<Jog`, `<Door`), restart the ack timeout\n\nOther firmware targets are unaffected.\n\n## Testing\n- Builds for `esp32dev`\n\n",
+            "state": "open",
+            "created_at": "2026-12-10T19:27:03+00:00",
+            "updated_at": "2026-12-11T04:43:34+00:00",
+            "closed_at": null,
+            "url": "https://github.com/luc-github/ESP3D/pull/1157",
+            "is_pr": true,
+            "labels": [],
+            "priority": "normal",
+            "assignee": null
+          },
           {
             "number": 1153,
             "title": "Update Orcaslicer pluggin to support V3.X",
@@ -1257,10 +1271,10 @@
     },
     "statistics": {
       "size": 142004,
-      "stars": 2015,
+      "stars": 2016,
       "forks": 506,
-      "open_issues": 7,
-      "watchers": 2015,
+      "open_issues": 8,
+      "watchers": 2016,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
     },
