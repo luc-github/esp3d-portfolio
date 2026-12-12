@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796994338.9873543,
+  "timestamp": 1797081246.124525,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -21,20 +21,6 @@
         },
         "protected": false,
         "issues": [
-          {
-            "number": 1157,
-            "title": "Keep GRBL stream alive during long moves in gcode host",
-            "body": "## Problem\nWhen streaming a file to GRBL/grblHAL through the gcode host, GRBL holds back the `ok` until its planner buffer has room. On long, slow moves that can take longer than `ESP_HOST_TIMEOUT`, so the stream aborts with a timeout error even though the machine is running normally.\n\n## Fix\nWhile in `HOST_WAIT4_ACK` on GRBL/grblHAL:\n- send a realtime `?` status request once per second (works even with no web client polling)\n- if the status report shows the machine is busy (`<Run`, `<Hold`, `<Jog`, `<Door`), restart the ack timeout\n\nOther firmware targets are unaffected.\n\n## Testing\n- Builds for `esp32dev`\n\n",
-            "state": "open",
-            "created_at": "2026-12-10T19:27:03+00:00",
-            "updated_at": "2026-12-11T04:43:34+00:00",
-            "closed_at": null,
-            "url": "https://github.com/luc-github/ESP3D/pull/1157",
-            "is_pr": true,
-            "labels": [],
-            "priority": "normal",
-            "assignee": null
-          },
           {
             "number": 1153,
             "title": "Update Orcaslicer pluggin to support V3.X",
@@ -184,7 +170,7 @@
       },
       {
         "login": "allcontributors[bot]",
-        "contributions": 25,
+        "contributions": 26,
         "url": "https://github.com/apps/allcontributors"
       },
       {
@@ -211,6 +197,11 @@
         "login": "AustinSaintAubin",
         "contributions": 3,
         "url": "https://github.com/AustinSaintAubin"
+      },
+      {
+        "login": "Ahmed-max",
+        "contributions": 1,
+        "url": "https://github.com/Ahmed-max"
       },
       {
         "login": "BerranRemzi",
@@ -265,6 +256,18 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "c6ecca2",
+          "message": "docs: add Ahmed-max as a contributor for code (#1158)\n\n* docs: update README.md [skip ci]\n\n* docs: update .all-contributorsrc [skip ci]\n\n---------\n\nCo-authored-by: allcontributors[bot] <46447321+allcontributors[bot]@users.noreply.github.com>",
+          "author": "allcontributors[bot]",
+          "date": "2026-12-12T01:34:12+00:00"
+        },
+        {
+          "sha": "e49578d",
+          "message": "Keep GRBL stream alive during long moves in gcode host (#1157)\n\n* Keep GRBL stream alive during long moves in gcode host\n\nGRBL only sends \"ok\" once its planner buffer has room, so a long, slow\nmove can take longer than ESP_HOST_TIMEOUT and the stream aborts with a\ntimeout even though the machine is fine.\n\nWhile waiting for an ack on GRBL/grblHAL, poll the status with a\nrealtime '?' every second and reset the ack timeout when the report\nshows the machine is still busy (Run/Hold/Jog/Door).\n\n* Handle more GRBL states in gcode host ack wait\n\n- Treat Home ($H) and Tool (grblHAL M6) as busy so they don't time out\n- Stop the stream immediately on Alarm with a new ERROR_ALARM code\n- Document that Hold/Door keep the stream waiting until resume or abort\n- Wrap the whole HOST_WAIT4_ACK case in one block, add isGrbl() helper\n- Reset the status poll timestamp when a stream starts",
+          "author": "Ahmed-max",
+          "date": "2026-12-12T01:32:19+00:00"
+        },
         {
           "sha": "5da7029",
           "message": "Update esp3d_sanity.h",
@@ -576,18 +579,6 @@
           "message": "Websocket file transfert",
           "author": "Luc",
           "date": "2026-05-12T04:17:20+00:00"
-        },
-        {
-          "sha": "6132284",
-          "message": "docs: add Binch3000 as a contributor for bug (#1129)\n\n* docs: update README.md [skip ci]\n\n* docs: update .all-contributorsrc [skip ci]\n\n---------\n\nCo-authored-by: allcontributors[bot] <46447321+allcontributors[bot]@users.noreply.github.com>",
-          "author": "allcontributors[bot]",
-          "date": "2026-03-19T01:32:17+00:00"
-        },
-        {
-          "sha": "b425508",
-          "message": "Fix compilation on eth if no wifi due to typo thanks @Binch3000",
-          "author": "Luc",
-          "date": "2026-03-19T00:39:34+00:00"
         }
       ],
       "commit_activity": [
@@ -1256,7 +1247,7 @@
         },
         {
           "week": "2026-12-06T00:00:00+00:00",
-          "total": 11,
+          "total": 13,
           "days": [
             2,
             3,
@@ -1264,16 +1255,16 @@
             0,
             0,
             0,
-            0
+            2
           ]
         }
       ]
     },
     "statistics": {
-      "size": 142004,
+      "size": 142017,
       "stars": 2016,
       "forks": 506,
-      "open_issues": 8,
+      "open_issues": 7,
       "watchers": 2016,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
