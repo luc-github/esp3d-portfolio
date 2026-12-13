@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797081269.8113945,
+  "timestamp": 1797159962.9154077,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -261,7 +261,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 378,
+        "contributions": 379,
         "url": "https://github.com/luc-github"
       },
       {
@@ -332,6 +332,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "c7b8655",
+          "message": "remove embedded web page from webui as now it has its own repository",
+          "author": "Luc",
+          "date": "2026-12-13T05:44:38+00:00"
+        },
         {
           "sha": "febca3b",
           "message": "Update node/npm version",
@@ -649,28 +655,9 @@
           "message": "Prepare code for release",
           "author": "Luc",
           "date": "2025-10-09T05:27:08+00:00"
-        },
-        {
-          "sha": "4026fee",
-          "message": "Update info.json",
-          "author": "Luc",
-          "date": "2025-03-12T07:04:07+00:00"
         }
       ],
       "commit_activity": [
-        {
-          "week": "2025-12-14T00:00:00+00:00",
-          "total": 5,
-          "days": [
-            0,
-            0,
-            3,
-            2,
-            0,
-            0,
-            0
-          ]
-        },
         {
           "week": "2025-12-21T00:00:00+00:00",
           "total": 0,
@@ -1333,11 +1320,24 @@
             0,
             0
           ]
+        },
+        {
+          "week": "2026-12-13T00:00:00+00:00",
+          "total": 1,
+          "days": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
         }
       ]
     },
     "statistics": {
-      "size": 153786,
+      "size": 153800,
       "stars": 906,
       "forks": 359,
       "open_issues": 13,
