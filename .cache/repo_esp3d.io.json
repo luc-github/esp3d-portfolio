@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797159998.2439373,
+  "timestamp": 1797249262.9140139,
   "data": {
     "name": "esp3d.io",
     "type": "main",
@@ -75,7 +75,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 248,
+        "contributions": 252,
         "url": "https://github.com/luc-github"
       },
       {
@@ -126,6 +126,30 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "d6042df",
+          "message": "Fix documentation slinks",
+          "author": "Luc",
+          "date": "2026-12-14T07:22:49+00:00"
+        },
+        {
+          "sha": "d40ec82",
+          "message": "Fix some links",
+          "author": "Luc",
+          "date": "2026-12-14T05:54:08+00:00"
+        },
+        {
+          "sha": "7bb9664",
+          "message": "Fix typo",
+          "author": "Luc",
+          "date": "2026-12-13T14:17:22+00:00"
+        },
+        {
+          "sha": "8a24683",
+          "message": "first esp3d.io FR series validated (8 pages), FR glossary, checks ignore BOM; note to esp3d.io",
+          "author": "Luc",
+          "date": "2026-12-13T12:12:44+00:00"
+        },
         {
           "sha": "d6452b7",
           "message": "Update compilation.mdx\n\nUpdate node/npm version",
@@ -425,30 +449,6 @@
           "message": "Update index.md\n\nfix typo in nano robin page",
           "author": "Luc",
           "date": "2025-10-26T07:00:46+00:00"
-        },
-        {
-          "sha": "d37f056",
-          "message": "Update for release",
-          "author": "Luc",
-          "date": "2025-10-09T06:03:12+00:00"
-        },
-        {
-          "sha": "a96ba01",
-          "message": "remove confusing line",
-          "author": "Luc",
-          "date": "2025-05-14T06:03:26+00:00"
-        },
-        {
-          "sha": "50202e5",
-          "message": "Update SD WiFi",
-          "author": "Luc",
-          "date": "2025-04-04T10:28:28+00:00"
-        },
-        {
-          "sha": "bb69524",
-          "message": "Add Lua script sample code",
-          "author": "Luc",
-          "date": "2025-01-17T00:17:38+00:00"
         }
       ],
       "commit_activity": [
@@ -1117,10 +1117,10 @@
         },
         {
           "week": "2026-12-13T00:00:00+00:00",
-          "total": 0,
+          "total": 4,
           "days": [
-            0,
-            0,
+            2,
+            2,
             0,
             0,
             0,
@@ -1131,7 +1131,7 @@
       ]
     },
     "statistics": {
-      "size": 130666,
+      "size": 130721,
       "stars": 13,
       "forks": 66,
       "open_issues": 3,
