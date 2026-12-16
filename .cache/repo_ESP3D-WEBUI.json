@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797357202.500012,
+  "timestamp": 1797417936.8970075,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -21,20 +21,6 @@
         },
         "protected": false,
         "issues": [
-          {
-            "number": 468,
-            "title": "Fix Marlin binary file transfer lifecycle",
-            "body": "## Summary\n\nRestores the proven pre-Heatshrink Marlin binary file transfer implementation.\n\n- Uses verified P0/P1/P2 mount commands.\n- Uses Marlin SYNC/QUERY/OPEN/WRITE/CLOSE sequencing.\n- Uses eight-packet pipelined WRITE windows.\n- Keeps transfer and cancellation cleanup tied to the exact sanitized destination filename.\n- Preserves LCD SD and USB list/play/delete behavior.\n\n## Testing\n\n- M115 and P0/P1/P2 syntax verified against Marlin source/hardware.\n- M28 B1, SYNC, QUERY, OPEN, WRITE acknowledgement, CLOSE, and M30 sequences observed on hardware.\n- Production Marlin WebUI bundle rebuilt successfully.\n- Round-trip tests passed.\n\n## Current status\n\nHeatshrink is disabled. The branch is rolled back to the proven uncompressed baseline and rebuilt.\n\n## Known limitations\n\n- ESP3D firmware relay isolation remains separate.\n- Final file persistence must be confirmed with M20 on the selected volume.",
-            "state": "open",
-            "created_at": "2026-11-29T01:16:18+00:00",
-            "updated_at": "2026-11-30T02:40:36+00:00",
-            "closed_at": null,
-            "url": "https://github.com/luc-github/ESP3D-WEBUI/pull/468",
-            "is_pr": true,
-            "labels": [],
-            "priority": "normal",
-            "assignee": null
-          },
           {
             "number": 467,
             "title": "Add Marlin LCD SD and USB file browsing",
@@ -261,7 +247,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 379,
+        "contributions": 380,
         "url": "https://github.com/luc-github"
       },
       {
@@ -310,6 +296,11 @@
         "url": "https://github.com/1001Rem"
       },
       {
+        "login": "anupamme",
+        "contributions": 1,
+        "url": "https://github.com/anupamme"
+      },
+      {
         "login": "duramson",
         "contributions": 1,
         "url": "https://github.com/duramson"
@@ -332,6 +323,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "13e21a2",
+          "message": "sync marlin embeded webserver with marlin",
+          "author": "Luc",
+          "date": "2026-12-16T05:28:27+00:00"
+        },
         {
           "sha": "c7b8655",
           "message": "remove embedded web page from webui as now it has its own repository",
@@ -649,12 +646,6 @@
           "message": "Add sponsors section and update contributors list\n\nAdded a sponsors section with links and images for various sponsorship tiers. Updated contributors list with new entries.",
           "author": "Luc",
           "date": "2025-10-09T05:46:54+00:00"
-        },
-        {
-          "sha": "06247f5",
-          "message": "Prepare code for release",
-          "author": "Luc",
-          "date": "2025-10-09T05:27:08+00:00"
         }
       ],
       "commit_activity": [
@@ -1167,7 +1158,7 @@
         },
         {
           "week": "2026-09-20T00:00:00+00:00",
-          "total": 1,
+          "total": 2,
           "days": [
             0,
             0,
@@ -1175,7 +1166,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         },
         {
@@ -1323,12 +1314,12 @@
         },
         {
           "week": "2026-12-13T00:00:00+00:00",
-          "total": 1,
+          "total": 2,
           "days": [
             1,
             0,
             0,
-            0,
+            1,
             0,
             0,
             0
@@ -1337,10 +1328,10 @@
       ]
     },
     "statistics": {
-      "size": 153800,
+      "size": 153804,
       "stars": 906,
-      "forks": 358,
-      "open_issues": 13,
+      "forks": 359,
+      "open_issues": 12,
       "watchers": 906,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
