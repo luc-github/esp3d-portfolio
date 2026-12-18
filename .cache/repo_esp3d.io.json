@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797480677.8823943,
+  "timestamp": 1797564739.6044273,
   "data": {
     "name": "esp3d.io",
     "type": "main",
@@ -75,7 +75,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 252,
+        "contributions": 254,
         "url": "https://github.com/luc-github"
       },
       {
@@ -126,6 +126,18 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "5391ce4",
+          "message": "Add French language",
+          "author": "Luc",
+          "date": "2026-12-17T16:23:39+00:00"
+        },
+        {
+          "sha": "ba418aa",
+          "message": "Update some translations",
+          "author": "Luc",
+          "date": "2026-12-16T06:52:12+00:00"
+        },
         {
           "sha": "d6042df",
           "message": "Fix documentation slinks",
@@ -437,18 +449,6 @@
           "message": "Update index.md",
           "author": "Luc",
           "date": "2025-11-13T04:49:38+00:00"
-        },
-        {
-          "sha": "126e63f",
-          "message": "add diff scripts for upload after new  build",
-          "author": "Luc",
-          "date": "2025-11-13T04:43:21+00:00"
-        },
-        {
-          "sha": "b5a6c85",
-          "message": "Update index.md\n\nfix typo in nano robin page",
-          "author": "Luc",
-          "date": "2025-10-26T07:00:46+00:00"
         }
       ],
       "commit_activity": [
@@ -1117,21 +1117,21 @@
         },
         {
           "week": "2026-12-13T00:00:00+00:00",
-          "total": 4,
+          "total": 6,
           "days": [
             2,
             2,
             0,
+            1,
             0,
-            0,
-            0,
+            1,
             0
           ]
         }
       ]
     },
     "statistics": {
-      "size": 130721,
+      "size": 133026,
       "stars": 13,
       "forks": 66,
       "open_issues": 3,
