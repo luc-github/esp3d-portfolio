@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797915829.4880748,
+  "timestamp": 1797999613.5635817,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -21,6 +21,26 @@
         },
         "protected": false,
         "issues": [
+          {
+            "number": 1160,
+            "title": "error stream failed 1",
+            "body": "Hello I'm using the latest ESP3D 3.2.0 with webui 3.1.0.M2.1. I'm using it with an ender3s1 with originally f401rct6 chip which ive put a f401vet6 in place so I could use all the features mriscoc's professional firmware offered. I've hooked up an external SPI SD card reader to the esp3d connected it to the S1's motherboard via TX RX and got it all working (i can share details on how i did it if anyone needs i've found an easier TX RX pad than the ch340g method and I got to keep the screen) its all good and all but there are 2 major problems. \n\nFirst one: When i send a print start via [ESP700] command it starts working gets the temps up etc but after a few mins marlin starts responding echo: busy processing and the ESP3D would quit with saying  error: stream failed: 1 which at that point the printer would just stay hot and wait. I've fixed this by tinkering with the GcodeHost::flush command found in gcode_host.cpp file. that code was checking whether grbl was busy and resetting the timeout. I've added a simple line that checks if the response form marlin is busy processing which if it is, resets the timeout. I'm just letting you guys know about this issue because I've seen that external SD is experimental.\n\nSecond issue: the webui has NO play button on gcode files from neither SD nor flash. I believe this is because I am using external SD. I have to type manually the start code and file path everytime to start a print a play button would be nice.\n\nTHANK YOU A LOT for this amazing project though. Really love it. the printer is printing from external SD right now its working beatifully for now :)",
+            "state": "open",
+            "created_at": "2026-12-22T19:05:10+00:00",
+            "updated_at": "2026-12-23T00:30:29+00:00",
+            "closed_at": null,
+            "url": "https://github.com/luc-github/ESP3D/issues/1160",
+            "is_pr": false,
+            "labels": [
+              "Marlin 2.X",
+              "ESP3D 3.X",
+              "Planned",
+              "Limitation",
+              "GCODE Streaming"
+            ],
+            "priority": "normal",
+            "assignee": null
+          },
           {
             "number": 1153,
             "title": "Update Orcaslicer pluggin to support V3.X",
@@ -1264,7 +1284,7 @@
       "size": 142135,
       "stars": 2025,
       "forks": 504,
-      "open_issues": 7,
+      "open_issues": 8,
       "watchers": 2025,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
