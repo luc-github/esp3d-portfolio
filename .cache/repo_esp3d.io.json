@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798171641.079575,
+  "timestamp": 1798257908.1350617,
   "data": {
     "name": "esp3d.io",
     "type": "main",
@@ -75,7 +75,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 255,
+        "contributions": 257,
         "url": "https://github.com/luc-github"
       },
       {
@@ -126,6 +126,18 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "477503a",
+          "message": "fix typos",
+          "author": "Luc",
+          "date": "2026-12-25T13:18:03+00:00"
+        },
+        {
+          "sha": "ad0fa1e",
+          "message": "Add Simplified chinese\n\nFix french/chinese on sponsoring",
+          "author": "Luc",
+          "date": "2026-12-25T12:40:36+00:00"
+        },
         {
           "sha": "68c82ad",
           "message": "Add Chinese\n\nFix French",
@@ -437,18 +449,6 @@
           "message": "Update batch files",
           "author": "Luc",
           "date": "2025-11-13T06:45:14+00:00"
-        },
-        {
-          "sha": "65de0bd",
-          "message": "Update ftp_transfert.py to fix remote path bug",
-          "author": "Luc",
-          "date": "2025-11-13T06:19:49+00:00"
-        },
-        {
-          "sha": "0a0050d",
-          "message": "Update versions.html",
-          "author": "Luc",
-          "date": "2025-11-13T04:50:45+00:00"
         }
       ],
       "commit_activity": [
@@ -1117,21 +1117,21 @@
         },
         {
           "week": "2026-12-20T00:00:00+00:00",
-          "total": 1,
+          "total": 3,
           "days": [
             0,
             0,
             1,
             0,
             0,
-            0,
+            2,
             0
           ]
         }
       ]
     },
     "statistics": {
-      "size": 135432,
+      "size": 138583,
       "stars": 13,
       "forks": 65,
       "open_issues": 3,
