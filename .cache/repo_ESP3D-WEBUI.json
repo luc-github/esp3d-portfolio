@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798343249.1407647,
+  "timestamp": 1798431086.6602774,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -247,7 +247,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 380,
+        "contributions": 381,
         "url": "https://github.com/luc-github"
       },
       {
@@ -323,6 +323,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "6a4c332",
+          "message": "Add multi language support in readme\n\nFix all contributor array again",
+          "author": "Luc",
+          "date": "2026-12-27T07:51:24+00:00"
+        },
         {
           "sha": "13e21a2",
           "message": "sync marlin embeded webserver with marlin",
@@ -640,28 +646,9 @@
           "message": "Fix table closing tag in README.md",
           "author": "Luc",
           "date": "2025-10-09T05:53:08+00:00"
-        },
-        {
-          "sha": "77c2a58",
-          "message": "Add sponsors section and update contributors list\n\nAdded a sponsors section with links and images for various sponsorship tiers. Updated contributors list with new entries.",
-          "author": "Luc",
-          "date": "2025-10-09T05:46:54+00:00"
         }
       ],
       "commit_activity": [
-        {
-          "week": "2025-12-28T00:00:00+00:00",
-          "total": 0,
-          "days": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
         {
           "week": "2026-01-04T00:00:00+00:00",
           "total": 0,
@@ -1324,11 +1311,24 @@
             0,
             0
           ]
+        },
+        {
+          "week": "2026-12-27T00:00:00+00:00",
+          "total": 1,
+          "days": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
         }
       ]
     },
     "statistics": {
-      "size": 153804,
+      "size": 153773,
       "stars": 904,
       "forks": 360,
       "open_issues": 12,
