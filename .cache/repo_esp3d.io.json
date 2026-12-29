@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798431128.1147637,
+  "timestamp": 1798522321.188299,
   "data": {
     "name": "esp3d.io",
     "type": "main",
@@ -75,7 +75,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 259,
+        "contributions": 260,
         "url": "https://github.com/luc-github"
       },
       {
@@ -126,6 +126,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "fff7640",
+          "message": "add spanish",
+          "author": "Luc",
+          "date": "2026-12-28T12:59:49+00:00"
+        },
         {
           "sha": "01929d4",
           "message": "fix chinese appear in french",
@@ -443,12 +449,6 @@
           "message": "Update README with version badge and disclaimer\n\nAdded version badge and updated disclaimer section.",
           "author": "Luc",
           "date": "2025-12-17T10:33:20+00:00"
-        },
-        {
-          "sha": "0df4c28",
-          "message": "Create info.json",
-          "author": "Luc",
-          "date": "2025-12-17T10:31:24+00:00"
         }
       ],
       "commit_activity": [
@@ -1117,10 +1117,10 @@
         },
         {
           "week": "2026-12-27T00:00:00+00:00",
-          "total": 2,
+          "total": 3,
           "days": [
             1,
-            1,
+            2,
             0,
             0,
             0,
@@ -1131,7 +1131,7 @@
       ]
     },
     "statistics": {
-      "size": 139484,
+      "size": 141881,
       "stars": 13,
       "forks": 65,
       "open_issues": 3,

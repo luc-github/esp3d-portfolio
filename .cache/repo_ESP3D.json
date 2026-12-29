@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798431063.20239,
+  "timestamp": 1798522263.7340186,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -21,6 +21,20 @@
         },
         "protected": false,
         "issues": [
+          {
+            "number": 1162,
+            "title": "ESP32: fix lost bytes in long serial replies from 1 Mbaud up",
+            "body": "From 1 Mbaud up, ESP3D on an ESP32 loses bytes of long replies. With Marlin at 1 Mbaud, every `M503` (2.7 KB) came out incomplete on the websocket, and sometimes the `ok` at its end was missing too. At 2 Mbaud even the short `M115` reply (637 bytes) never came out complete.\n\nThere are two causes, and both need a fix:\n\n- **The RX buffer is too small.** 512 bytes last only 5 ms at 1 Mbaud. It is 4096 bytes on ESP32 now. ESP8266 keeps 512, because it has much less RAM.\n- **The UART FIFO overflows.** It has 128 bytes, and the Arduino core empties it only when 120 are in. At 1 Mbaud the interrupt then has 80 \u00b5s before bytes are lost, and with WiFi running it is sometimes later than that. Now it empties it as soon as 64 bytes are in, so it has 640 \u00b5s.\n\nI sent each command 40 times and counted the complete replies (`M503` = 2697 bytes, `M115` = 637 bytes):\n\n| | 1 Mbaud<br>`M503`, `M115` | 2 Mbaud<br>`M503`, `M115` | 8 Mbaud (out of spec)<br>`M503`, `M115` |\n|---|---|---|---|\n| Before | 0/40, 38/40 | 0/40, 0/40 | 0/40, at most 2/40 |\n| Only the bigger buffer | 20/40, 40/40 | 0/40, 40/40 | 18/40, 17/40 |\n| Only the FIFO change | 0/40, 20/40 | 0/40, 0/40 | 0/40, 0/40 |\n| **Both (this PR)** | **140/140, 40/40** | **40/40, 40/40** | **139/140, 40/40** |\n\nThe 1 Mbaud runs used the current `3.X` (dc428931). The 2 and 8 Mbaud runs used the same `3.X` plus only a longer list of baud rates, because `3.X` stops at 2 Mbaud. 8 Mbaud is above the 5 Mbaud the datasheet allows, so it is only there to show the trend. I did not measure 5 Mbaud. One `M503` at 8 Mbaud came out as 2641 bytes even with both changes, and I did not look into why.\n\nAt 115200, 250000 and 500000, nothing was lost before or after.\n\nIt takes 3.5 KB more RAM on ESP32. ESP8266 builds do not change.\n\nI tested it on an ESP32 (BTT ESP32U) with Marlin on a BTT SKR 3 EZ. It also builds for ESP32-S3, ESP32-C6 and ESP8266, but I did not run it on those.\n",
+            "state": "open",
+            "created_at": "2026-12-28T08:08:13+00:00",
+            "updated_at": "2026-12-28T08:08:13+00:00",
+            "closed_at": null,
+            "url": "https://github.com/luc-github/ESP3D/pull/1162",
+            "is_pr": true,
+            "labels": [],
+            "priority": "normal",
+            "assignee": null
+          },
           {
             "number": 1161,
             "title": "Fast uploads to Marlin's SD card: would you take a PR once the Marlin side is merged?",
@@ -1298,7 +1312,7 @@
       "size": 142544,
       "stars": 2025,
       "forks": 505,
-      "open_issues": 9,
+      "open_issues": 10,
       "watchers": 2025,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
