@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798522327.7227254,
+  "timestamp": 1798605041.0924077,
   "data": {
     "name": "esp3d-webinstaller",
     "type": "main",
@@ -14,10 +14,10 @@
         "label": "Production",
         "is_production": true,
         "last_commit": {
-          "sha": "09774a6",
-          "message": "Add ads blocker detector",
+          "sha": "56fd5d3",
+          "message": "Add multil language for readme",
           "author": "Luc",
-          "date": "2026-12-28T09:09:12+00:00"
+          "date": "2026-12-29T06:51:49+00:00"
         },
         "protected": false,
         "issues": []
@@ -26,12 +26,18 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 51,
+        "contributions": 52,
         "url": "https://github.com/luc-github"
       }
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "56fd5d3",
+          "message": "Add multil language for readme",
+          "author": "Luc",
+          "date": "2026-12-29T06:51:49+00:00"
+        },
         {
           "sha": "09774a6",
           "message": "Add ads blocker detector",
@@ -1005,11 +1011,11 @@
         },
         {
           "week": "2026-12-27T00:00:00+00:00",
-          "total": 1,
+          "total": 2,
           "days": [
             0,
             1,
-            0,
+            1,
             0,
             0,
             0,
@@ -1019,7 +1025,7 @@
       ]
     },
     "statistics": {
-      "size": 276415,
+      "size": 276467,
       "stars": 2,
       "forks": 0,
       "open_issues": 0,
@@ -1029,8 +1035,8 @@
     },
     "version_info": {
       "version": null,
-      "devt": "1.1.1",
-      "display": "dev:1.1.1",
+      "devt": "1.1.2",
+      "display": "dev:1.1.2",
       "status": "development"
     }
   }

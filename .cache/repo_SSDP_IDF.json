@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798522342.8318572,
+  "timestamp": 1798605057.426406,
   "data": {
     "name": "SSDP_IDF",
     "type": "dependency",
@@ -14,10 +14,10 @@
         "label": "Production",
         "is_production": true,
         "last_commit": {
-          "sha": "c65c52c",
-          "message": "Add version badge to README\n\nAdded version badge to README for SSDP IDF component.",
+          "sha": "d7f5bf0",
+          "message": "Add multi languages Readme",
           "author": "Luc",
-          "date": "2025-12-17T09:56:42+00:00"
+          "date": "2026-12-29T06:53:19+00:00"
         },
         "protected": false,
         "issues": [
@@ -43,12 +43,18 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 29,
+        "contributions": 30,
         "url": "https://github.com/luc-github"
       }
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "d7f5bf0",
+          "message": "Add multi languages Readme",
+          "author": "Luc",
+          "date": "2026-12-29T06:53:19+00:00"
+        },
         {
           "sha": "c65c52c",
           "message": "Add version badge to README\n\nAdded version badge to README for SSDP IDF component.",
@@ -890,11 +896,11 @@
         },
         {
           "week": "2026-12-27T00:00:00+00:00",
-          "total": 0,
+          "total": 1,
           "days": [
             0,
             0,
-            0,
+            1,
             0,
             0,
             0,
@@ -904,7 +910,7 @@
       ]
     },
     "statistics": {
-      "size": 96,
+      "size": 100,
       "stars": 4,
       "forks": 3,
       "open_issues": 1,

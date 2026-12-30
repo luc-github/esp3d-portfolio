@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798522263.7340186,
+  "timestamp": 1798604972.7417614,
   "data": {
     "name": "ESP3D",
     "type": "main",
@@ -21,34 +21,6 @@
         },
         "protected": false,
         "issues": [
-          {
-            "number": 1162,
-            "title": "ESP32: fix lost bytes in long serial replies from 1 Mbaud up",
-            "body": "From 1 Mbaud up, ESP3D on an ESP32 loses bytes of long replies. With Marlin at 1 Mbaud, every `M503` (2.7 KB) came out incomplete on the websocket, and sometimes the `ok` at its end was missing too. At 2 Mbaud even the short `M115` reply (637 bytes) never came out complete.\n\nThere are two causes, and both need a fix:\n\n- **The RX buffer is too small.** 512 bytes last only 5 ms at 1 Mbaud. It is 4096 bytes on ESP32 now. ESP8266 keeps 512, because it has much less RAM.\n- **The UART FIFO overflows.** It has 128 bytes, and the Arduino core empties it only when 120 are in. At 1 Mbaud the interrupt then has 80 \u00b5s before bytes are lost, and with WiFi running it is sometimes later than that. Now it empties it as soon as 64 bytes are in, so it has 640 \u00b5s.\n\nI sent each command 40 times and counted the complete replies (`M503` = 2697 bytes, `M115` = 637 bytes):\n\n| | 1 Mbaud<br>`M503`, `M115` | 2 Mbaud<br>`M503`, `M115` | 8 Mbaud (out of spec)<br>`M503`, `M115` |\n|---|---|---|---|\n| Before | 0/40, 38/40 | 0/40, 0/40 | 0/40, at most 2/40 |\n| Only the bigger buffer | 20/40, 40/40 | 0/40, 40/40 | 18/40, 17/40 |\n| Only the FIFO change | 0/40, 20/40 | 0/40, 0/40 | 0/40, 0/40 |\n| **Both (this PR)** | **140/140, 40/40** | **40/40, 40/40** | **139/140, 40/40** |\n\nThe 1 Mbaud runs used the current `3.X` (dc428931). The 2 and 8 Mbaud runs used the same `3.X` plus only a longer list of baud rates, because `3.X` stops at 2 Mbaud. 8 Mbaud is above the 5 Mbaud the datasheet allows, so it is only there to show the trend. I did not measure 5 Mbaud. One `M503` at 8 Mbaud came out as 2641 bytes even with both changes, and I did not look into why.\n\nAt 115200, 250000 and 500000, nothing was lost before or after.\n\nIt takes 3.5 KB more RAM on ESP32. ESP8266 builds do not change.\n\nI tested it on an ESP32 (BTT ESP32U) with Marlin on a BTT SKR 3 EZ. It also builds for ESP32-S3, ESP32-C6 and ESP8266, but I did not run it on those.\n",
-            "state": "open",
-            "created_at": "2026-12-28T08:08:13+00:00",
-            "updated_at": "2026-12-28T08:08:13+00:00",
-            "closed_at": null,
-            "url": "https://github.com/luc-github/ESP3D/pull/1162",
-            "is_pr": true,
-            "labels": [],
-            "priority": "normal",
-            "assignee": null
-          },
-          {
-            "number": 1161,
-            "title": "Fast uploads to Marlin's SD card: would you take a PR once the Marlin side is merged?",
-            "body": "Hi Luc, you merged some PRs of mine in 2023: the Home Assistant notifications (#971, and their docs), and the persistent terminal history in the WebUI (luc-github/ESP3D-WEBUI#378). I also contribute to Marlin (41 merged PRs, mostly FT Motion and Linear Advance).\n\nI read #1147 and #1155, so I know you don't want to build on `M28 B1` while it is unfinished. That is why I am improving the Marlin side first (MarlinFirmware/Marlin#29171 and MarlinFirmware/Marlin#29167, in review).\n\nOver WiFi through ESP3D to the printer's SD card (BTT SKR 3):\n\n| 3DBenchy, 3.66 MB of G-code | time |\n|---|---|\n| **Today:** line by line (`M28`), UART at the current max (2 Mbaud) | ~24 min |\n| Binary, UART at the current max (2 Mbaud) | 18.4 s |\n| Binary, UART at 8 Mbaud (1) | 7.4 s |\n| Binary, SPI (2) | 7.3 s |\n| Binary, UART at 8 Mbaud, bigger TCP window (1) (3) | 4.9 s |\n| Binary, SPI, bigger TCP window (2) (3) | 2.8 s |\n| Binary, SPI, bigger TCP window, compressed with [gcode-compress](https://pypi.org/project/gcode-compress/) (2) (3) (4) | **0.5 s** |\n\nWithout SPI, the compressed file takes 0.8 s over the UART at 8 Mbaud, with no extra pins.\n\n(1) Needs MarlinFirmware/Marlin#29167 and the first ESP3D PR below.\n(2) SPI and deflate are two more Marlin PRs. They build on MarlinFirmware/Marlin#29171, so I will open them when it is merged.\n(3) lwIP with a 24 KB TCP window instead of 5.7 KB. Without it, WiFi is the limit, so SPI is no faster than the UART. See the WiFi PR below.\n(4) A small tool I wrote for this (deflate and G-code delta). It runs on the computer, as an [OrcaSlicer plugin](https://github.com/dbuezas/gcode-compress#orcaslicer-plugin-no-install-needed) or as a post-processing script in PrusaSlicer, Bambu Studio and others. The Benchy shrinks to 0.6 MB, and Marlin decompresses it while it writes to the SD card.\n\n**Your concerns in those PRs**\n- **Reliability:** packets have a checksum and are resent. If the transfer stops, Marlin goes back to G-code after 10 s. In a stress test, 136 of 136 uploads arrived with the right CRC.\n- **One step:** a single `POST /upload_serial`, streamed to the printer. Orca Slicer already works with it as it is.\n- **Small:** no compression library in ESP3D, it only passes the data on.\n- **Limits:** ESP32 only, off by default, and Marlin needs `BINARY_FILE_TRANSFER`. ESP8266 builds do not change.\n\n**The PRs I have ready**, small and in this order:\n1. **UART:** rates up to 8 Mbaud, and a fix for lost bytes: at 8 Mbaud under WiFi load, 200 `M503` replies had 55 UART overflows, now 0.\n2. **Web server:** faster file uploads, and an idle browser connection no longer blocks the others for 5 s.\n3. **WiFi:** faster receive, for the `esp32_4_4_7` env. WiFi and TCP code in IRAM, flash at 80 MHz, and lwIP with the bigger TCP window. The first build compiles lwIP from Espressif's source, so there is no binary in the repo. This takes the SPI upload from 10.5 s to 2.8 s.\n4. **Binary upload:** `POST /upload_serial`.\n5. **SPI:** the same upload with the data over SPI, on the pins that boards like the SKR 3 already have on their WiFi header. It falls back to the UART.\n6. **ESP3D-WEBUI:** the SD panel can upload to Marlin's SD card when ESP3D offers `/upload_serial`. It is one small change in the Marlin `SD-source.js`.\n\nOne more thing for Orca Slicer on macOS: without IPv6, every lookup of `<hostname>.local` waits 5 s, so starting a print takes 15 s more. I fixed that at Espressif (espressif/esp-protocols#1245, in review), so ESP3D needs no change for it.\n\nThe first three PRs are useful on their own, so I can open them now if you like. The last three would wait until the Marlin PRs are merged. Would you review them? If you would do something differently, I'd rather know before I send them.\n",
-            "state": "open",
-            "created_at": "2026-12-26T11:43:26+00:00",
-            "updated_at": "2026-12-27T08:20:13+00:00",
-            "closed_at": null,
-            "url": "https://github.com/luc-github/ESP3D/issues/1161",
-            "is_pr": false,
-            "labels": [],
-            "priority": "normal",
-            "assignee": null
-          },
           {
             "number": 1160,
             "title": "error stream failed 1",
@@ -257,6 +229,11 @@
         "url": "https://github.com/BerranRemzi"
       },
       {
+        "login": "dbuezas",
+        "contributions": 1,
+        "url": "https://github.com/dbuezas"
+      },
+      {
         "login": "KingBain",
         "contributions": 1,
         "url": "https://github.com/KingBain"
@@ -304,6 +281,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "4558a77",
+          "message": "Fix lost bytes in long serial replies on ESP32 from 1 Mbaud up (#1162)\n\nFrom 1 Mbaud up, long replies such as Marlin's M503 (2.7 KB) lost bytes in two places:\n\n- The 512-byte RX buffer got full. It is 4096 bytes on ESP32 now. ESP8266 keeps 512.\n- The 128-byte UART FIFO overflowed, because the core empties it only when 120 bytes are in.\n  Now it does so as soon as 64 are in.\n\nComplete M503 replies at 1 Mbaud: 0 of 40 before, 20 of 40 with only the bigger buffer,\n0 of 40 with only the FIFO threshold, 140 of 140 with both. At 2 Mbaud: 0 of 40 before,\n40 of 40 with both.",
+          "author": "David Buezas",
+          "date": "2026-12-29T07:37:17+00:00"
+        },
         {
           "sha": "dc42893",
           "message": "Add embedded page as module",
@@ -621,12 +604,6 @@
           "message": "Add device-info in mdns services\n\nRemove unnecessary relation with WEBSERVER\nBetter port selection for esp3d service",
           "author": "Luc",
           "date": "2026-05-28T06:32:42+00:00"
-        },
-        {
-          "sha": "456fe95",
-          "message": "Code cleanup - removing Line as API is no more supported by Line",
-          "author": "Luc",
-          "date": "2026-05-27T02:55:16+00:00"
         }
       ],
       "commit_activity": [
@@ -1295,11 +1272,11 @@
         },
         {
           "week": "2026-12-27T00:00:00+00:00",
-          "total": 0,
+          "total": 1,
           "days": [
             0,
             0,
-            0,
+            1,
             0,
             0,
             0,
@@ -1309,10 +1286,10 @@
       ]
     },
     "statistics": {
-      "size": 142544,
+      "size": 142559,
       "stars": 2025,
-      "forks": 505,
-      "open_issues": 10,
+      "forks": 506,
+      "open_issues": 8,
       "watchers": 2025,
       "default_branch": "3.X",
       "license": "GNU General Public License v3.0"
