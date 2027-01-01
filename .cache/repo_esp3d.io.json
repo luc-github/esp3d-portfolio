@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798692001.63835,
+  "timestamp": 1798779282.3484964,
   "data": {
     "name": "esp3d.io",
     "type": "main",
@@ -75,7 +75,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 261,
+        "contributions": 262,
         "url": "https://github.com/luc-github"
       },
       {
@@ -126,6 +126,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "4debdc6",
+          "message": "Add italian",
+          "author": "Luc",
+          "date": "2026-12-31T13:22:48+00:00"
+        },
         {
           "sha": "3bbb4dc",
           "message": "Add multilanguage",
@@ -443,12 +449,6 @@
           "message": "Create themes showcase directory\n\nAdd orca theme from gilex-dev",
           "author": "Luc",
           "date": "2026-03-29T08:00:41+00:00"
-        },
-        {
-          "sha": "b876b42",
-          "message": "Add OrcaSlicer oriented theme (#51)\n\nAdd a second dark theme that fixes some issues of the original & uses similar accent colors to OrcaSlicer.\r\n\r\nThe initial loading-screen happens before the user-theme is loaded, so you still get flash-banged when you refresh the page.\r\n\r\nThe file is minified using `uglifycss` and compressed with `gzip`.\r\n\r\nColors are set via CSS variables and can easily be changed:\r\n```css\r\n  --bg: #2d2d30;\r\n  --bg-secondary: #36363c;\r\n  --border: #38383d;\r\n  --primary: #00675b;\r\n  --secondary: #0e7c74;\r\n  --text-dark: #ced8d7;\r\n  --text-light: #fff;\r\n  --menu-shadow: #000;\r\n```",
-          "author": "gilex",
-          "date": "2026-03-25T02:01:48+00:00"
         }
       ],
       "commit_activity": [
@@ -1117,13 +1117,13 @@
         },
         {
           "week": "2026-12-27T00:00:00+00:00",
-          "total": 4,
+          "total": 5,
           "days": [
             1,
             2,
             1,
             0,
-            0,
+            1,
             0,
             0
           ]
@@ -1131,7 +1131,7 @@
       ]
     },
     "statistics": {
-      "size": 141894,
+      "size": 144244,
       "stars": 13,
       "forks": 65,
       "open_issues": 3,
