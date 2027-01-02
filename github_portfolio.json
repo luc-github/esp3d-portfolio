@@ -7,7 +7,7 @@
       "url": "https://github.com/luc-github/ESP3D",
       "language": "C",
       "created_at": "2015-04-16T13:47:44+00:00",
-      "updated_at": "2026-12-21T02:31:57+00:00",
+      "updated_at": "2027-01-01T21:09:25+00:00",
       "branches": [
         {
           "name": "3.0",
@@ -40,11 +40,11 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 9,
-              "days_since_update": 7,
+              "age_days": 10,
+              "days_since_update": 8,
               "is_stale": false,
-              "is_recent": true,
-              "activity_status": "active",
+              "is_recent": false,
+              "activity_status": "inactive",
               "size_estimate": "large",
               "complexity": "low",
               "related_issues": [],
@@ -71,8 +71,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 59,
-              "days_since_update": 59,
+              "age_days": 60,
+              "days_since_update": 60,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -106,8 +106,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 62,
-              "days_since_update": 62,
+              "age_days": 63,
+              "days_since_update": 63,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -134,8 +134,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1408,
-              "days_since_update": 271,
+              "age_days": 1409,
+              "days_since_update": 272,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -162,8 +162,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 3092,
-              "days_since_update": 330,
+              "age_days": 3093,
+              "days_since_update": 331,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -191,8 +191,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1618,
-              "days_since_update": 645,
+              "age_days": 1619,
+              "days_since_update": 646,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -220,8 +220,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2167,
-              "days_since_update": 794,
+              "age_days": 2168,
+              "days_since_update": 795,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -248,8 +248,8 @@
               ],
               "priority": "normal",
               "assignee": "luc-github",
-              "age_days": 2159,
-              "days_since_update": 1031,
+              "age_days": 2160,
+              "days_since_update": 1032,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -268,8 +268,8 @@
               "normal": 8
             },
             "ages": {
-              "recent": 1,
-              "active": 0,
+              "recent": 0,
+              "active": 1,
               "stale": 7
             },
             "complexity": {
@@ -1392,11 +1392,11 @@
         ]
       },
       "statistics": {
-        "size": 142576,
-        "stars": 2025,
+        "size": 142587,
+        "stars": 2026,
         "forks": 506,
         "open_issues": 8,
-        "watchers": 2025,
+        "watchers": 2026,
         "default_branch": "3.X",
         "license": "GNU General Public License v3.0"
       },
@@ -1450,8 +1450,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 271,
-              "days_since_update": 271,
+              "age_days": 272,
+              "days_since_update": 272,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1490,10 +1490,10 @@
           "label": "Development",
           "is_production": false,
           "last_commit": {
-            "sha": "7ca1559",
-            "message": "Add multi languages Readme",
+            "sha": "aa81129",
+            "message": "Add multilanguage support in read me",
             "author": "Luc",
-            "date": "2026-12-29T06:54:11+00:00"
+            "date": "2027-01-02T03:25:39+00:00"
           },
           "protected": false,
           "issues": [
@@ -1515,8 +1515,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 68,
-              "days_since_update": 68,
+              "age_days": 69,
+              "days_since_update": 69,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1547,8 +1547,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 69,
-              "days_since_update": 68,
+              "age_days": 70,
+              "days_since_update": 69,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1575,8 +1575,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 271,
-              "days_since_update": 271,
+              "age_days": 272,
+              "days_since_update": 272,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1605,8 +1605,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 649,
-              "days_since_update": 649,
+              "age_days": 650,
+              "days_since_update": 650,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -1633,8 +1633,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1794,
-              "days_since_update": 741,
+              "age_days": 1795,
+              "days_since_update": 742,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2776,8 +2776,8 @@
               "labels": [],
               "priority": "normal",
               "assignee": null,
-              "age_days": 34,
-              "days_since_update": 33,
+              "age_days": 35,
+              "days_since_update": 34,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2804,8 +2804,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 55,
-              "days_since_update": 55,
+              "age_days": 56,
+              "days_since_update": 56,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2832,8 +2832,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 55,
-              "days_since_update": 55,
+              "age_days": 56,
+              "days_since_update": 56,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2860,8 +2860,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 297,
-              "days_since_update": 277,
+              "age_days": 298,
+              "days_since_update": 278,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2892,8 +2892,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 942,
-              "days_since_update": 352,
+              "age_days": 943,
+              "days_since_update": 353,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2918,8 +2918,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 487,
-              "days_since_update": 486,
+              "age_days": 488,
+              "days_since_update": 487,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2947,8 +2947,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1692,
-              "days_since_update": 766,
+              "age_days": 1693,
+              "days_since_update": 767,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -2977,8 +2977,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2273,
-              "days_since_update": 809,
+              "age_days": 2274,
+              "days_since_update": 810,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3006,8 +3006,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2353,
-              "days_since_update": 809,
+              "age_days": 2354,
+              "days_since_update": 810,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3034,8 +3034,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1566,
-              "days_since_update": 809,
+              "age_days": 1567,
+              "days_since_update": 810,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3062,8 +3062,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2553,
-              "days_since_update": 1599,
+              "age_days": 2554,
+              "days_since_update": 1600,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3092,8 +3092,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1696,
-              "days_since_update": 1669,
+              "age_days": 1697,
+              "days_since_update": 1670,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -3133,7 +3133,7 @@
       "contributors": [
         {
           "login": "luc-github",
-          "contributions": 382,
+          "contributions": 383,
           "url": "https://github.com/luc-github"
         },
         {
@@ -3209,6 +3209,12 @@
       ],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "44105ba",
+            "message": "Add multilanguage support in read me\n\nFixtypo for mks",
+            "author": "Luc",
+            "date": "2027-01-02T03:30:14+00:00"
+          },
           {
             "sha": "fb0febc",
             "message": "Add multilanguage readme",
@@ -3526,12 +3532,6 @@
             "message": "Update README.md",
             "author": "Luc",
             "date": "2025-11-02T08:21:59+00:00"
-          },
-          {
-            "sha": "cb335e9",
-            "message": "Update README.md",
-            "author": "Luc",
-            "date": "2025-11-02T08:16:47+00:00"
           }
         ],
         "commit_activity": [
@@ -4200,7 +4200,7 @@
           },
           {
             "week": "2026-12-27T00:00:00+00:00",
-            "total": 2,
+            "total": 3,
             "days": [
               1,
               0,
@@ -4208,7 +4208,7 @@
               0,
               0,
               0,
-              0
+              1
             ]
           }
         ]
@@ -4216,7 +4216,7 @@
       "statistics": {
         "size": 153782,
         "stars": 904,
-        "forks": 360,
+        "forks": 361,
         "open_issues": 12,
         "watchers": 904,
         "default_branch": "3.X",
@@ -4273,8 +4273,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 368,
-              "days_since_update": 52,
+              "age_days": 369,
+              "days_since_update": 53,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -4299,8 +4299,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 809,
-              "days_since_update": 809,
+              "age_days": 810,
+              "days_since_update": 810,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -4327,8 +4327,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 869,
-              "days_since_update": 869,
+              "age_days": 870,
+              "days_since_update": 870,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -4354,7 +4354,7 @@
               "priority": "normal",
               "assignee": null,
               "age_days": 985,
-              "days_since_update": 871,
+              "days_since_update": 872,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -8546,10 +8546,10 @@
           "label": "Production",
           "is_production": true,
           "last_commit": {
-            "sha": "fc6d08d",
-            "message": "Add multi languages Readme\n\nadd latest changes from mks support",
+            "sha": "85f6051",
+            "message": "Add multilanguage support in read me\n\nAdd italian in UI",
             "author": "Luc",
-            "date": "2026-12-29T06:55:06+00:00"
+            "date": "2027-01-02T03:31:12+00:00"
           },
           "protected": false,
           "issues": [],
@@ -8572,7 +8572,7 @@
       "contributors": [
         {
           "login": "luc-github",
-          "contributions": 114,
+          "contributions": 115,
           "url": "https://github.com/luc-github"
         },
         {
@@ -8588,6 +8588,12 @@
       ],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "85f6051",
+            "message": "Add multilanguage support in read me\n\nAdd italian in UI",
+            "author": "Luc",
+            "date": "2027-01-02T03:31:12+00:00"
+          },
           {
             "sha": "fc6d08d",
             "message": "Add multi languages Readme\n\nadd latest changes from mks support",
@@ -8905,12 +8911,6 @@
             "message": "Add Serial Bridge setting\n\nFix Pin reset defined if not pin is actually selected\nImplement same API for Serial port as for pin to auto clean selection",
             "author": "Luc",
             "date": "2022-08-18T01:13:31+00:00"
-          },
-          {
-            "sha": "3b1576c",
-            "message": "Bump platformio esp32 to 5.0.0",
-            "author": "Luc",
-            "date": "2022-07-23T05:17:52+00:00"
           }
         ],
         "commit_activity": [
@@ -9579,7 +9579,7 @@
           },
           {
             "week": "2026-12-27T00:00:00+00:00",
-            "total": 1,
+            "total": 2,
             "days": [
               0,
               0,
@@ -9587,7 +9587,7 @@
               0,
               0,
               0,
-              0
+              1
             ]
           }
         ]
@@ -9651,8 +9651,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 674,
-              "days_since_update": 674,
+              "age_days": 675,
+              "days_since_update": 675,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9677,8 +9677,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1402,
-              "days_since_update": 1402,
+              "age_days": 1403,
+              "days_since_update": 1403,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9703,8 +9703,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1402,
-              "days_since_update": 1402,
+              "age_days": 1403,
+              "days_since_update": 1403,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -9742,7 +9742,7 @@
       "contributors": [
         {
           "login": "luc-github",
-          "contributions": 262,
+          "contributions": 264,
           "url": "https://github.com/luc-github"
         },
         {
@@ -9793,6 +9793,18 @@
       ],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "7dfbfd0",
+            "message": "Add italian and german\n\nShrink Astro content data store for more locales",
+            "author": "Luc",
+            "date": "2027-01-02T03:44:38+00:00"
+          },
+          {
+            "sha": "021efaf",
+            "message": "Update language list",
+            "author": "Luc",
+            "date": "2027-01-01T14:56:21+00:00"
+          },
           {
             "sha": "4debdc6",
             "message": "Add italian",
@@ -10104,18 +10116,6 @@
             "message": "Fix typos",
             "author": "Luc",
             "date": "2026-04-13T16:23:09+00:00"
-          },
-          {
-            "sha": "10eb797",
-            "message": "Porting ESP3D",
-            "author": "Luc",
-            "date": "2026-04-13T16:00:12+00:00"
-          },
-          {
-            "sha": "e43fab0",
-            "message": "Create themes showcase directory\n\nAdd orca theme from gilex-dev",
-            "author": "Luc",
-            "date": "2026-03-29T08:00:41+00:00"
           }
         ],
         "commit_activity": [
@@ -10784,21 +10784,21 @@
           },
           {
             "week": "2026-12-27T00:00:00+00:00",
-            "total": 5,
+            "total": 7,
             "days": [
               1,
               2,
               1,
               0,
               1,
-              0,
-              0
+              1,
+              1
             ]
           }
         ]
       },
       "statistics": {
-        "size": 144244,
+        "size": 140603,
         "stars": 13,
         "forks": 65,
         "open_issues": 3,
@@ -10834,10 +10834,10 @@
           "label": "Production",
           "is_production": true,
           "last_commit": {
-            "sha": "56fd5d3",
-            "message": "Add multil language for readme",
+            "sha": "26fd23e",
+            "message": "Update README.md",
             "author": "Luc",
-            "date": "2026-12-29T06:51:49+00:00"
+            "date": "2027-01-02T04:03:12+00:00"
           },
           "protected": false,
           "issues": [],
@@ -10860,12 +10860,24 @@
       "contributors": [
         {
           "login": "luc-github",
-          "contributions": 52,
+          "contributions": 54,
           "url": "https://github.com/luc-github"
         }
       ],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "26fd23e",
+            "message": "Update README.md",
+            "author": "Luc",
+            "date": "2027-01-02T04:03:12+00:00"
+          },
+          {
+            "sha": "91fc63d",
+            "message": "Add multilanguage support in read me\n\nAdd multilanguage support in ui",
+            "author": "Luc",
+            "date": "2027-01-02T03:28:50+00:00"
+          },
           {
             "sha": "56fd5d3",
             "message": "Add multil language for readme",
@@ -11845,7 +11857,7 @@
           },
           {
             "week": "2026-12-27T00:00:00+00:00",
-            "total": 2,
+            "total": 4,
             "days": [
               0,
               1,
@@ -11853,7 +11865,7 @@
               0,
               0,
               0,
-              0
+              2
             ]
           }
         ]
@@ -11869,8 +11881,8 @@
       },
       "version_info": {
         "version": null,
-        "devt": "1.1.2",
-        "display": "dev:1.1.2",
+        "devt": "1.1.3",
+        "display": "dev:1.1.3",
         "status": "development"
       },
       "health_score": {
@@ -11918,8 +11930,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 344,
-              "days_since_update": 312,
+              "age_days": 345,
+              "days_since_update": 313,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11944,8 +11956,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 584,
-              "days_since_update": 584,
+              "age_days": 585,
+              "days_since_update": 585,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11970,8 +11982,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1326,
-              "days_since_update": 1326,
+              "age_days": 1327,
+              "days_since_update": 1327,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -11997,8 +12009,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 2522,
-              "days_since_update": 2505,
+              "age_days": 2523,
+              "days_since_update": 2506,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -13100,10 +13112,10 @@
           "label": "Production",
           "is_production": true,
           "last_commit": {
-            "sha": "d7f5bf0",
-            "message": "Add multi languages Readme",
+            "sha": "2f8f965",
+            "message": "Add multilanguage support in read me",
             "author": "Luc",
-            "date": "2026-12-29T06:53:19+00:00"
+            "date": "2027-01-02T03:11:46+00:00"
           },
           "protected": false,
           "issues": [
@@ -13122,8 +13134,8 @@
               ],
               "priority": "normal",
               "assignee": null,
-              "age_days": 1326,
-              "days_since_update": 1326,
+              "age_days": 1327,
+              "days_since_update": 1327,
               "is_stale": true,
               "is_recent": false,
               "activity_status": "stale",
@@ -13161,12 +13173,18 @@
       "contributors": [
         {
           "login": "luc-github",
-          "contributions": 30,
+          "contributions": 31,
           "url": "https://github.com/luc-github"
         }
       ],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "2f8f965",
+            "message": "Add multilanguage support in read me",
+            "author": "Luc",
+            "date": "2027-01-02T03:11:46+00:00"
+          },
           {
             "sha": "d7f5bf0",
             "message": "Add multi languages Readme",
@@ -14014,7 +14032,7 @@
           },
           {
             "week": "2026-12-27T00:00:00+00:00",
-            "total": 1,
+            "total": 2,
             "days": [
               0,
               0,
@@ -14022,13 +14040,13 @@
               0,
               0,
               0,
-              0
+              1
             ]
           }
         ]
       },
       "statistics": {
-        "size": 100,
+        "size": 102,
         "stars": 4,
         "forks": 3,
         "open_issues": 1,
@@ -14064,10 +14082,10 @@
           "label": "Production",
           "is_production": true,
           "last_commit": {
-            "sha": "0450ea4",
-            "message": "Add multilanguages",
+            "sha": "f7436eb",
+            "message": "Add multilanguage readme",
             "author": "Luc",
-            "date": "2026-12-29T06:51:03+00:00"
+            "date": "2027-01-02T03:07:02+00:00"
           },
           "protected": false,
           "issues": [],
@@ -14090,12 +14108,18 @@
       "contributors": [
         {
           "login": "luc-github",
-          "contributions": 16,
+          "contributions": 17,
           "url": "https://github.com/luc-github"
         }
       ],
       "activity": {
         "recent_commits": [
+          {
+            "sha": "f7436eb",
+            "message": "Add multilanguage readme",
+            "author": "Luc",
+            "date": "2027-01-02T03:07:02+00:00"
+          },
           {
             "sha": "0450ea4",
             "message": "Add multilanguages",
@@ -14859,7 +14883,7 @@
           },
           {
             "week": "2026-12-27T00:00:00+00:00",
-            "total": 1,
+            "total": 2,
             "days": [
               0,
               0,
@@ -14867,13 +14891,13 @@
               0,
               0,
               0,
-              0
+              1
             ]
           }
         ]
       },
       "statistics": {
-        "size": 119,
+        "size": 122,
         "stars": 19,
         "forks": 5,
         "open_issues": 0,
@@ -17018,8 +17042,8 @@
   "rate_limit": {
     "core": {
       "limit": 5000,
-      "remaining": 4914,
-      "reset": "2027-01-01T05:40:43+00:00"
+      "remaining": 4906,
+      "reset": "2027-01-02T05:00:34+00:00"
     }
   },
   "stats": {
@@ -17035,9 +17059,9 @@
         "MDX": 1,
         "Python": 1
       },
-      "total_size": 1096137,
-      "total_stars": 3228,
-      "total_forks": 1037,
+      "total_size": 1092512,
+      "total_stars": 3229,
+      "total_forks": 1038,
       "branches": {
         "production": 12,
         "development": 4,
@@ -17049,7 +17073,7 @@
       "open_count": 38,
       "closed_count": 0,
       "close_rate": 0.0,
-      "avg_age_days": 1061.2556761914138,
+      "avg_age_days": 1062.2354097757311,
       "avg_resolution_time": 0,
       "priority_distribution": {
         "normal": 38
@@ -17061,11 +17085,11 @@
       }
     },
     "activity": {
-      "total_commits": 15,
+      "total_commits": 21,
       "commit_frequency": {
-        "daily": 0.596153846153846,
-        "weekly": 4.1730769230769225,
-        "monthly": 16.69230769230769
+        "daily": 0.6181318681318682,
+        "weekly": 4.326923076923077,
+        "monthly": 17.307692307692307
       },
       "active_contributors": {
         "last_week": 2,
@@ -17090,7 +17114,7 @@
           7,
           7,
           5,
-          3,
+          2,
           1,
           0,
           0,
@@ -17192,7 +17216,7 @@
           4,
           7,
           6,
-          0,
+          1,
           1,
           0,
           0,
@@ -17207,9 +17231,9 @@
           6,
           3,
           1,
+          7,
+          3,
           1,
-          2,
-          2,
           4,
           2,
           10,
@@ -17238,7 +17262,7 @@
           3,
           5,
           10,
-          4,
+          2,
           5,
           4,
           4,
@@ -17265,11 +17289,11 @@
         },
         {
           "date": "2026-11",
-          "count": 4
+          "count": 3
         },
         {
           "date": "2026-10",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-09",
@@ -17565,7 +17589,7 @@
         },
         {
           "date": "2026-12-27",
-          "count": 13
+          "count": 21
         }
       ]
     }
@@ -17577,6 +17601,111 @@
         "type": "main",
         "description": "Documentation of ESP3D Ecosystem",
         "url": "https://github.com/luc-github/esp3d.io",
+        "is_private": false,
+        "score": {
+          "commits": 2,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 1,
+          "total": 6
+        },
+        "details": {
+          "commits": 2,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 2.0,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "esp3d-webinstaller",
+        "type": "main",
+        "description": "Web Installer for ESP32 projects",
+        "url": "https://github.com/luc-github/esp3d-webinstaller",
+        "is_private": false,
+        "score": {
+          "commits": 2,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 1,
+          "total": 6
+        },
+        "details": {
+          "commits": 2,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 2.0,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "ESP3D-WEBUI",
+        "type": "main",
+        "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
+        "url": "https://github.com/luc-github/ESP3D-WEBUI",
+        "is_private": false,
+        "score": {
+          "commits": 1,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 1,
+          "total": 3
+        },
+        "details": {
+          "commits": 1,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 1.0,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "ESP3D-Configurator",
+        "type": "main",
+        "description": "Configurator for ESP3D Firmware",
+        "url": "https://github.com/luc-github/ESP3D-Configurator",
+        "is_private": false,
+        "score": {
+          "commits": 1,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 1,
+          "total": 3
+        },
+        "details": {
+          "commits": 1,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 1.0,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "SSDP_IDF",
+        "type": "dependency",
+        "description": "SSDP IDF component for ESP32",
+        "url": "https://github.com/luc-github/SSDP_IDF",
+        "is_private": false,
+        "score": {
+          "commits": 1,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 1,
+          "total": 3
+        },
+        "details": {
+          "commits": 1,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 1.0,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "esp32-usb-serial",
+        "type": "dependency",
+        "description": "Arduino Library to use USB as OTG on ESP32 capable devices based on espressif IDF components",
+        "url": "https://github.com/luc-github/esp32-usb-serial",
         "is_private": false,
         "score": {
           "commits": 1,
@@ -17636,27 +17765,6 @@
         }
       },
       {
-        "name": "ESP3D-WEBUI",
-        "type": "main",
-        "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
-        "url": "https://github.com/luc-github/ESP3D-WEBUI",
-        "is_private": false,
-        "score": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 1,
-          "total": 0
-        },
-        "details": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.0,
-          "issues_per_day": 0.0
-        }
-      },
-      {
         "name": "ESP3D-TFT",
         "type": "main",
         "description": "ESP3D Firmware for ESP32 based TFT ",
@@ -17699,94 +17807,10 @@
         }
       },
       {
-        "name": "ESP3D-Configurator",
-        "type": "main",
-        "description": "Configurator for ESP3D Firmware",
-        "url": "https://github.com/luc-github/ESP3D-Configurator",
-        "is_private": false,
-        "score": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 1,
-          "total": 0
-        },
-        "details": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.0,
-          "issues_per_day": 0.0
-        }
-      },
-      {
-        "name": "esp3d-webinstaller",
-        "type": "main",
-        "description": "Web Installer for ESP32 projects",
-        "url": "https://github.com/luc-github/esp3d-webinstaller",
-        "is_private": false,
-        "score": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 1,
-          "total": 0
-        },
-        "details": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.0,
-          "issues_per_day": 0.0
-        }
-      },
-      {
         "name": "ESP32SSDP",
         "type": "dependency",
         "description": "Simple SSDP library for ESP32",
         "url": "https://github.com/luc-github/ESP32SSDP",
-        "is_private": false,
-        "score": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 1,
-          "total": 0
-        },
-        "details": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.0,
-          "issues_per_day": 0.0
-        }
-      },
-      {
-        "name": "SSDP_IDF",
-        "type": "dependency",
-        "description": "SSDP IDF component for ESP32",
-        "url": "https://github.com/luc-github/SSDP_IDF",
-        "is_private": false,
-        "score": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 1,
-          "total": 0
-        },
-        "details": {
-          "commits": 0,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.0,
-          "issues_per_day": 0.0
-        }
-      },
-      {
-        "name": "esp32-usb-serial",
-        "type": "dependency",
-        "description": "Arduino Library to use USB as OTG on ESP32 capable devices based on espressif IDF components",
-        "url": "https://github.com/luc-github/esp32-usb-serial",
         "is_private": false,
         "score": {
           "commits": 0,
@@ -17890,10 +17914,52 @@
         }
       },
       {
+        "name": "esp3d-webinstaller",
+        "type": "main",
+        "description": "Web Installer for ESP32 projects",
+        "url": "https://github.com/luc-github/esp3d-webinstaller",
+        "is_private": false,
+        "score": {
+          "commits": 4,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 7,
+          "total": 12
+        },
+        "details": {
+          "commits": 4,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 0.5714285714285714,
+          "issues_per_day": 0.0
+        }
+      },
+      {
         "name": "ESP3D-WEBUI",
         "type": "main",
         "description": "A Web UI for ESP8266 or ESP32 based boards connected to 3D printers / CNC",
         "url": "https://github.com/luc-github/ESP3D-WEBUI",
+        "is_private": false,
+        "score": {
+          "commits": 3,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 7,
+          "total": 9
+        },
+        "details": {
+          "commits": 3,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 0.42857142857142855,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "ESP3D-Configurator",
+        "type": "main",
+        "description": "Configurator for ESP3D Firmware",
+        "url": "https://github.com/luc-github/ESP3D-Configurator",
         "is_private": false,
         "score": {
           "commits": 2,
@@ -17911,10 +17977,31 @@
         }
       },
       {
-        "name": "esp3d-webinstaller",
-        "type": "main",
-        "description": "Web Installer for ESP32 projects",
-        "url": "https://github.com/luc-github/esp3d-webinstaller",
+        "name": "SSDP_IDF",
+        "type": "dependency",
+        "description": "SSDP IDF component for ESP32",
+        "url": "https://github.com/luc-github/SSDP_IDF",
+        "is_private": false,
+        "score": {
+          "commits": 2,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 7,
+          "total": 6
+        },
+        "details": {
+          "commits": 2,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 0.2857142857142857,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "esp32-usb-serial",
+        "type": "dependency",
+        "description": "Arduino Library to use USB as OTG on ESP32 capable devices based on espressif IDF components",
+        "url": "https://github.com/luc-github/esp32-usb-serial",
         "is_private": false,
         "score": {
           "commits": 2,
@@ -17936,69 +18023,6 @@
         "type": "main",
         "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
         "url": "https://github.com/luc-github/ESP3D",
-        "is_private": false,
-        "score": {
-          "commits": 1,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 7,
-          "total": 3
-        },
-        "details": {
-          "commits": 1,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.14285714285714285,
-          "issues_per_day": 0.0
-        }
-      },
-      {
-        "name": "ESP3D-Configurator",
-        "type": "main",
-        "description": "Configurator for ESP3D Firmware",
-        "url": "https://github.com/luc-github/ESP3D-Configurator",
-        "is_private": false,
-        "score": {
-          "commits": 1,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 7,
-          "total": 3
-        },
-        "details": {
-          "commits": 1,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.14285714285714285,
-          "issues_per_day": 0.0
-        }
-      },
-      {
-        "name": "SSDP_IDF",
-        "type": "dependency",
-        "description": "SSDP IDF component for ESP32",
-        "url": "https://github.com/luc-github/SSDP_IDF",
-        "is_private": false,
-        "score": {
-          "commits": 1,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 7,
-          "total": 3
-        },
-        "details": {
-          "commits": 1,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.14285714285714285,
-          "issues_per_day": 0.0
-        }
-      },
-      {
-        "name": "esp32-usb-serial",
-        "type": "dependency",
-        "description": "Arduino Library to use USB as OTG on ESP32 capable devices based on espressif IDF components",
-        "url": "https://github.com/luc-github/esp32-usb-serial",
         "is_private": false,
         "score": {
           "commits": 1,
@@ -18165,6 +18189,27 @@
     ],
     "monthly": [
       {
+        "name": "esp3d.io",
+        "type": "main",
+        "description": "Documentation of ESP3D Ecosystem",
+        "url": "https://github.com/luc-github/esp3d.io",
+        "is_private": false,
+        "score": {
+          "commits": 26,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 30,
+          "total": 78
+        },
+        "details": {
+          "commits": 26,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 0.8666666666666667,
+          "issues_per_day": 0.0
+        }
+      },
+      {
         "name": "ESP3D",
         "type": "main",
         "description": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
@@ -18183,27 +18228,6 @@
           "comments": 0,
           "commits_per_day": 0.8,
           "issues_per_day": 0.03333333333333333
-        }
-      },
-      {
-        "name": "esp3d.io",
-        "type": "main",
-        "description": "Documentation of ESP3D Ecosystem",
-        "url": "https://github.com/luc-github/esp3d.io",
-        "is_private": false,
-        "score": {
-          "commits": 24,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 30,
-          "total": 72
-        },
-        "details": {
-          "commits": 24,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.8,
-          "issues_per_day": 0.0
         }
       },
       {
@@ -18234,17 +18258,17 @@
         "url": "https://github.com/luc-github/ESP3D-WEBUI",
         "is_private": false,
         "score": {
-          "commits": 11,
+          "commits": 12,
           "issues": 0,
           "comments": 0,
           "period_days": 30,
-          "total": 33
+          "total": 36
         },
         "details": {
-          "commits": 11,
+          "commits": 12,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 0.36666666666666664,
+          "commits_per_day": 0.4,
           "issues_per_day": 0.0
         }
       },
@@ -18255,17 +18279,17 @@
         "url": "https://github.com/luc-github/esp3d-webinstaller",
         "is_private": false,
         "score": {
-          "commits": 6,
+          "commits": 8,
           "issues": 0,
           "comments": 0,
           "period_days": 30,
-          "total": 18
+          "total": 24
         },
         "details": {
-          "commits": 6,
+          "commits": 8,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 0.2,
+          "commits_per_day": 0.26666666666666666,
           "issues_per_day": 0.0
         }
       },
@@ -18274,6 +18298,27 @@
         "type": "main",
         "description": "Configurator for ESP3D Firmware",
         "url": "https://github.com/luc-github/ESP3D-Configurator",
+        "is_private": false,
+        "score": {
+          "commits": 3,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 30,
+          "total": 9
+        },
+        "details": {
+          "commits": 3,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 0.1,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "SSDP_IDF",
+        "type": "dependency",
+        "description": "SSDP IDF component for ESP32",
+        "url": "https://github.com/luc-github/SSDP_IDF",
         "is_private": false,
         "score": {
           "commits": 2,
@@ -18291,44 +18336,23 @@
         }
       },
       {
-        "name": "SSDP_IDF",
-        "type": "dependency",
-        "description": "SSDP IDF component for ESP32",
-        "url": "https://github.com/luc-github/SSDP_IDF",
-        "is_private": false,
-        "score": {
-          "commits": 1,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 30,
-          "total": 3
-        },
-        "details": {
-          "commits": 1,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.03333333333333333,
-          "issues_per_day": 0.0
-        }
-      },
-      {
         "name": "esp32-usb-serial",
         "type": "dependency",
         "description": "Arduino Library to use USB as OTG on ESP32 capable devices based on espressif IDF components",
         "url": "https://github.com/luc-github/esp32-usb-serial",
         "is_private": false,
         "score": {
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "comments": 0,
           "period_days": 30,
-          "total": 3
+          "total": 6
         },
         "details": {
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 0.03333333333333333,
+          "commits_per_day": 0.06666666666666667,
           "issues_per_day": 0.0
         }
       },
@@ -18530,17 +18554,17 @@
         "url": "https://github.com/luc-github/ESP3D-WEBUI",
         "is_private": false,
         "score": {
-          "commits": 42,
+          "commits": 43,
           "issues": 5,
           "comments": 0,
           "period_days": 365,
-          "total": 136
+          "total": 139
         },
         "details": {
-          "commits": 42,
+          "commits": 43,
           "issues": 5,
           "comments": 0,
-          "commits_per_day": 0.11506849315068493,
+          "commits_per_day": 0.1178082191780822,
           "issues_per_day": 0.0136986301369863
         }
       },
@@ -18551,17 +18575,38 @@
         "url": "https://github.com/luc-github/esp3d-webinstaller",
         "is_private": false,
         "score": {
-          "commits": 26,
+          "commits": 28,
           "issues": 0,
           "comments": 0,
           "period_days": 365,
-          "total": 78
+          "total": 84
         },
         "details": {
-          "commits": 26,
+          "commits": 28,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 0.07123287671232877,
+          "commits_per_day": 0.07671232876712329,
+          "issues_per_day": 0.0
+        }
+      },
+      {
+        "name": "ESP3D-Configurator",
+        "type": "main",
+        "description": "Configurator for ESP3D Firmware",
+        "url": "https://github.com/luc-github/ESP3D-Configurator",
+        "is_private": false,
+        "score": {
+          "commits": 12,
+          "issues": 0,
+          "comments": 0,
+          "period_days": 365,
+          "total": 36
+        },
+        "details": {
+          "commits": 12,
+          "issues": 0,
+          "comments": 0,
+          "commits_per_day": 0.03287671232876712,
           "issues_per_day": 0.0
         }
       },
@@ -18584,27 +18629,6 @@
           "comments": 0,
           "commits_per_day": 0.024657534246575342,
           "issues_per_day": 0.010958904109589041
-        }
-      },
-      {
-        "name": "ESP3D-Configurator",
-        "type": "main",
-        "description": "Configurator for ESP3D Firmware",
-        "url": "https://github.com/luc-github/ESP3D-Configurator",
-        "is_private": false,
-        "score": {
-          "commits": 11,
-          "issues": 0,
-          "comments": 0,
-          "period_days": 365,
-          "total": 33
-        },
-        "details": {
-          "commits": 11,
-          "issues": 0,
-          "comments": 0,
-          "commits_per_day": 0.030136986301369864,
-          "issues_per_day": 0.0
         }
       },
       {
@@ -18656,17 +18680,17 @@
         "url": "https://github.com/luc-github/SSDP_IDF",
         "is_private": false,
         "score": {
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "comments": 0,
           "period_days": 365,
-          "total": 3
+          "total": 6
         },
         "details": {
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 0.0027397260273972603,
+          "commits_per_day": 0.005479452054794521,
           "issues_per_day": 0.0
         }
       },
@@ -18677,17 +18701,17 @@
         "url": "https://github.com/luc-github/esp32-usb-serial",
         "is_private": false,
         "score": {
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "comments": 0,
           "period_days": 365,
-          "total": 3
+          "total": 6
         },
         "details": {
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "comments": 0,
-          "commits_per_day": 0.0027397260273972603,
+          "commits_per_day": 0.005479452054794521,
           "issues_per_day": 0.0
         }
       },

@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798779308.5551414,
+  "timestamp": 1798863956.9852748,
   "data": {
     "name": "SSDP_IDF",
     "type": "dependency",
@@ -14,10 +14,10 @@
         "label": "Production",
         "is_production": true,
         "last_commit": {
-          "sha": "d7f5bf0",
-          "message": "Add multi languages Readme",
+          "sha": "2f8f965",
+          "message": "Add multilanguage support in read me",
           "author": "Luc",
-          "date": "2026-12-29T06:53:19+00:00"
+          "date": "2027-01-02T03:11:46+00:00"
         },
         "protected": false,
         "issues": [
@@ -43,12 +43,18 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 30,
+        "contributions": 31,
         "url": "https://github.com/luc-github"
       }
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "2f8f965",
+          "message": "Add multilanguage support in read me",
+          "author": "Luc",
+          "date": "2027-01-02T03:11:46+00:00"
+        },
         {
           "sha": "d7f5bf0",
           "message": "Add multi languages Readme",
@@ -896,7 +902,7 @@
         },
         {
           "week": "2026-12-27T00:00:00+00:00",
-          "total": 1,
+          "total": 2,
           "days": [
             0,
             0,
@@ -904,13 +910,13 @@
             0,
             0,
             0,
-            0
+            1
           ]
         }
       ]
     },
     "statistics": {
-      "size": 100,
+      "size": 102,
       "stars": 4,
       "forks": 3,
       "open_issues": 1,

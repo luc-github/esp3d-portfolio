@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798779274.574986,
+  "timestamp": 1798863921.6156006,
   "data": {
     "name": "ESP3D-Configurator",
     "type": "main",
@@ -14,10 +14,10 @@
         "label": "Production",
         "is_production": true,
         "last_commit": {
-          "sha": "fc6d08d",
-          "message": "Add multi languages Readme\n\nadd latest changes from mks support",
+          "sha": "85f6051",
+          "message": "Add multilanguage support in read me\n\nAdd italian in UI",
           "author": "Luc",
-          "date": "2026-12-29T06:55:06+00:00"
+          "date": "2027-01-02T03:31:12+00:00"
         },
         "protected": false,
         "issues": []
@@ -26,7 +26,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 114,
+        "contributions": 115,
         "url": "https://github.com/luc-github"
       },
       {
@@ -42,6 +42,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "85f6051",
+          "message": "Add multilanguage support in read me\n\nAdd italian in UI",
+          "author": "Luc",
+          "date": "2027-01-02T03:31:12+00:00"
+        },
         {
           "sha": "fc6d08d",
           "message": "Add multi languages Readme\n\nadd latest changes from mks support",
@@ -359,12 +365,6 @@
           "message": "Add Serial Bridge setting\n\nFix Pin reset defined if not pin is actually selected\nImplement same API for Serial port as for pin to auto clean selection",
           "author": "Luc",
           "date": "2022-08-18T01:13:31+00:00"
-        },
-        {
-          "sha": "3b1576c",
-          "message": "Bump platformio esp32 to 5.0.0",
-          "author": "Luc",
-          "date": "2022-07-23T05:17:52+00:00"
         }
       ],
       "commit_activity": [
@@ -1033,7 +1033,7 @@
         },
         {
           "week": "2026-12-27T00:00:00+00:00",
-          "total": 1,
+          "total": 2,
           "days": [
             0,
             0,
@@ -1041,7 +1041,7 @@
             0,
             0,
             0,
-            0
+            1
           ]
         }
       ]

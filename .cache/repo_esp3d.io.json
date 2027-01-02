@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798779282.3484964,
+  "timestamp": 1798863932.07364,
   "data": {
     "name": "esp3d.io",
     "type": "main",
@@ -75,7 +75,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 262,
+        "contributions": 264,
         "url": "https://github.com/luc-github"
       },
       {
@@ -126,6 +126,18 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "7dfbfd0",
+          "message": "Add italian and german\n\nShrink Astro content data store for more locales",
+          "author": "Luc",
+          "date": "2027-01-02T03:44:38+00:00"
+        },
+        {
+          "sha": "021efaf",
+          "message": "Update language list",
+          "author": "Luc",
+          "date": "2027-01-01T14:56:21+00:00"
+        },
         {
           "sha": "4debdc6",
           "message": "Add italian",
@@ -437,18 +449,6 @@
           "message": "Fix typos",
           "author": "Luc",
           "date": "2026-04-13T16:23:09+00:00"
-        },
-        {
-          "sha": "10eb797",
-          "message": "Porting ESP3D",
-          "author": "Luc",
-          "date": "2026-04-13T16:00:12+00:00"
-        },
-        {
-          "sha": "e43fab0",
-          "message": "Create themes showcase directory\n\nAdd orca theme from gilex-dev",
-          "author": "Luc",
-          "date": "2026-03-29T08:00:41+00:00"
         }
       ],
       "commit_activity": [
@@ -1117,21 +1117,21 @@
         },
         {
           "week": "2026-12-27T00:00:00+00:00",
-          "total": 5,
+          "total": 7,
           "days": [
             1,
             2,
             1,
             0,
             1,
-            0,
-            0
+            1,
+            1
           ]
         }
       ]
     },
     "statistics": {
-      "size": 144244,
+      "size": 140603,
       "stars": 13,
       "forks": 65,
       "open_issues": 3,

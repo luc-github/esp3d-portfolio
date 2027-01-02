@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798779248.49684,
+  "timestamp": 1798863894.6603913,
   "data": {
     "name": "ESP3D-WEBUI",
     "type": "main",
@@ -247,7 +247,7 @@
     "contributors": [
       {
         "login": "luc-github",
-        "contributions": 382,
+        "contributions": 383,
         "url": "https://github.com/luc-github"
       },
       {
@@ -323,6 +323,12 @@
     ],
     "activity": {
       "recent_commits": [
+        {
+          "sha": "44105ba",
+          "message": "Add multilanguage support in read me\n\nFixtypo for mks",
+          "author": "Luc",
+          "date": "2027-01-02T03:30:14+00:00"
+        },
         {
           "sha": "fb0febc",
           "message": "Add multilanguage readme",
@@ -640,12 +646,6 @@
           "message": "Update README.md",
           "author": "Luc",
           "date": "2025-11-02T08:21:59+00:00"
-        },
-        {
-          "sha": "cb335e9",
-          "message": "Update README.md",
-          "author": "Luc",
-          "date": "2025-11-02T08:16:47+00:00"
         }
       ],
       "commit_activity": [
@@ -1314,7 +1314,7 @@
         },
         {
           "week": "2026-12-27T00:00:00+00:00",
-          "total": 2,
+          "total": 3,
           "days": [
             1,
             0,
@@ -1322,7 +1322,7 @@
             0,
             0,
             0,
-            0
+            1
           ]
         }
       ]
@@ -1330,7 +1330,7 @@
     "statistics": {
       "size": 153782,
       "stars": 904,
-      "forks": 360,
+      "forks": 361,
       "open_issues": 12,
       "watchers": 904,
       "default_branch": "3.X",
